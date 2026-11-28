@@ -11,6 +11,8 @@ faq: 훈련하면 개가 아예 안 짖게 되나? | 미국동물학대방지협
  짖을 때 혼내면 줄어드나? | 같은 안내는 영역을 지키려고 짖는 개는 꾸짖거나 소리쳐도 무시할 수 있다고 적었다. 벌로 짖음을 눌러도 지키려는 마음은 그대로여서, 경고 없이 무는 것 같은 다른 방법으로 나타날 수 있다고 한다.
  짖음 때문에 병원에 갈 일도 있나? | 이 안내는 개가 통증 때문에 짖는 일도 있다며, 짖음 문제를 풀려고 하기 전에 수의사에게 진찰받아 병이 까닭이 아닌지 확인하라고 한다.
 sources: American Society for the Prevention of Cruelty to Animals(ASPCA). Barking(보호자 안내, 게시 연도 표기 없음, 2026년 11월 확인) | https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/barking
+date: 2026-11-29
+publish: yes
 ---
 택배 기사가 복도를 지나갈 때마다 개가 현관으로 달려가 짖어, 「조용히 해」를 하루에도 몇 번씩 외친 적 있으시죠? 외쳐도 다음 날이면 똑같다.
 

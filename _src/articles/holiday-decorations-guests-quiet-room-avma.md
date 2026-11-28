@@ -11,6 +11,8 @@ faq: 트리 장식 가운데 무엇을 조심해야 하나? | 미국수의사회
  손님이 올 때 반려동물은 어디에 두나? | 같은 안내는 모든 반려동물이 물러나고 싶을 때 갈 수 있는 편안하고 조용한 실내 자리가 있어야 한다고 한다. 손님 곁에서 긴장하는 반려동물은 좋아하는 장난감과 함께 다른 방이나 켄넬에 둔다.
  손님이 드나들 때 왜 문을 살피라고 하나? | 이 안내는 손님을 맞고 외투를 받는 사이 반려동물이 문밖으로 빠져나가 길을 잃을 수 있다고 적었다.
 sources: American Veterinary Medical Association(AVMA). Winter holiday pet safety(보호자 안내, 게시 연도 표기 없음, 2026년 11월 확인) | https://www.avma.org/resources-tools/pet-owners/petcare/holiday-pet-safety
+date: 2026-11-29
+publish: yes
 ---
 트리를 세운 날, 고양이가 반짝이 줄을 물고 달아나 온 집을 쫓아다닌 적 있으시죠? 손님이 몰려온 날에는 개가 종일 헐떡이며 현관만 바라보기도 한다.
 

@@ -11,6 +11,8 @@ faq: 떠나보낸 지 한참 됐는데 아직 실감이 안 나는 것은 이상
  슬픈 감정은 빨리 털어 내는 것이 좋은가? | 같은 안내는 감정을 밀어내거나 모른 척하기보다 시간을 들여 그 감정을 마주하고 다루는 편이 더 건강한 애도로 이어질 수 있다고 적었다.
  애도에는 정해진 단계가 있나? | 이 안내는 애도의 여정이 정해진 틀이나 단계의 순서를 따르지 않는다고 말한다.
 sources: American Veterinary Medical Association(AVMA). Coping with the loss of a pet(보호자 안내, AVMA 소책자 Pet Loss and Grief 바탕, 게시 연도 표기 없음, 2026년 11월 확인) | https://www.avma.org/resources-tools/pet-owners/petcare/coping-loss-pet
+date: 2026-11-30
+publish: yes
 ---
 누가 「이제 좀 괜찮아?」 하고 물으면 「응, 괜찮아」 하고 웃어 넘기고, 집에 돌아와 불을 켜기 전에 한참 서 있던 적 있다. 빨리 예전으로 돌아가야 한다는 마음이 슬픔을 서랍에 밀어 넣게 한다.
 

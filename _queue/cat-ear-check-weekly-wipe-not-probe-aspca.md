@@ -12,7 +12,7 @@ faq: 건강한 고양이 귀 안쪽은 어떤 모습인가? | 미국동물학대
  귀 진드기는 어떻게 알아보나? | 이 안내는 귀를 지나치게 가려워하는 것과 커피 가루처럼 보이는 찌꺼기를 대표 신호로 든다. 반려동물 사이에 잘 옮는다고 한다.
 sources: American Society for the Prevention of Cruelty to Animals(ASPCA). Cat Grooming Tips(보호자 안내, 게시 연도 표기 없음, 2026년 11월 확인) | https://www.aspca.org/pet-care/cat-care/cat-grooming-tips
 ---
-고양이가 뒷발로 귀를 한참 긁다가 머리를 털어도, 「가려운가 보다」 하고 지나친 적 있으시죠? 귀는 털에 가려 있어 일부러 들춰 보지 않으면 볼 일이 없다.
+고양이가 뒷발로 귀를 한참 긁다가 머리를 털어도, 「가려운가 보다」 하고 지나친 적 있다. 귀는 털에 가려 있어 일부러 들춰 보지 않으면 볼 일이 없다.
 
 ## 지금 해 볼 일
 

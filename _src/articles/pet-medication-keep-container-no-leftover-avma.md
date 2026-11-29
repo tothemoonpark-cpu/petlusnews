@@ -14,7 +14,7 @@ sources: American Veterinary Medical Association(AVMA). Your Pet's Medications(�
 date: 2026-11-27
 publish: yes
 ---
-서랍을 열었다가 지난번에 먹이다 남은 약 봉지를 보고, 「그때랑 증상이 똑같은데 이걸 먹일까」 하고 망설인 적 있으시죠? 병원에 갈 시간이 없는 날에는 더 그렇다.
+서랍을 열었다가 지난번에 먹이다 남은 약 봉지를 보고, 「그때랑 증상이 똑같은데 이걸 먹일까」 하고 망설인 적 있다. 병원에 갈 시간이 없는 날에는 더 그렇다.
 
 ## 지금 해 볼 일
 

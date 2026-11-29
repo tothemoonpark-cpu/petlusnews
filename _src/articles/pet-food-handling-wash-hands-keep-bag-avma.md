@@ -14,7 +14,7 @@ sources: American Veterinary Medical Association(AVMA). Safe handling of pet foo
 date: 2026-11-27
 publish: yes
 ---
-새 사료를 사 오면 통에 쏟아붓고 포대는 바로 버린 적 있으시죠? 밥을 줄 때는 밥그릇으로 사료를 푹 떠서 담기도 한다.
+새 사료를 사 오면 통에 쏟아붓고 포대는 바로 버린 적 있다. 밥을 줄 때는 밥그릇으로 사료를 푹 떠서 담기도 한다.
 
 ## 지금 해 볼 일
 

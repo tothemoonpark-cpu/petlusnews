@@ -14,7 +14,7 @@ sources: Cornell University College of Veterinary Medicine, Cornell Feline Healt
 date: 2026-11-25
 publish: yes
 ---
-자다 일어난 고양이가 몇 번 꿀렁이더니 젖은 털 뭉치를 토해 놓은 것을 보신 적 있으시죠? 헤어볼이다. 이름과 달리 토해 낸 헤어볼은 둥글기보다 가늘고 긴 모양일 때가 많다.
+자다 일어난 고양이가 몇 번 꿀렁이더니 젖은 털 뭉치를 토해 놓은 것을 본 적 있다. 헤어볼이다. 이름과 달리 토해 낸 헤어볼은 둥글기보다 가늘고 긴 모양일 때가 많다.
 
 ## 지금 해 볼 일
 

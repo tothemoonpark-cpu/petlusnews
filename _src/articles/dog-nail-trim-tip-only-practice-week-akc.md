@@ -17,7 +17,7 @@ sources: Washington State University College of Veterinary Medicine. How to clip
 date: 2026-11-26
 publish: yes
 ---
-발톱깎이를 꺼내기만 해도 개가 소파 밑으로 숨은 적 있으시죠? 바닥을 걸을 때 발톱 소리가 또각또각 나는데도 한 번 피를 본 뒤로는 손이 가지 않는 집이 많다.
+발톱깎이를 꺼내기만 해도 개가 소파 밑으로 숨은 적 있다. 바닥을 걸을 때 발톱 소리가 또각또각 나는데도 한 번 피를 본 뒤로는 손이 가지 않는 집이 많다.
 
 ## 지금 해 볼 일
 

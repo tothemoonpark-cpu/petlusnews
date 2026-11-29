@@ -14,7 +14,7 @@ sources: American Veterinary Medical Association(AVMA). Winter holiday pet safet
 date: 2026-11-28
 publish: yes
 ---
-모임이 끝나고 상을 치우다가, 접시에 남은 고기 껍질과 뼈를 「이건 네 거」 하고 개에게 내민 적 있으시죠? 손님이 식탁 밑으로 한 점씩 건네는 날도 있다.
+모임이 끝나고 상을 치우다가, 접시에 남은 고기 껍질과 뼈를 「이건 네 거」 하고 개에게 내민 적 있다. 손님이 식탁 밑으로 한 점씩 건네는 날도 있다.
 
 ## 지금 해 볼 일
 

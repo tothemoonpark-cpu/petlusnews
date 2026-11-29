@@ -12,7 +12,7 @@ faq: 고양이는 어떻게 들어 올리나? | 미국동물학대방지협회 �
  병원에는 언제 가나? | 이 안내는 적어도 한 해에 한 번 검진을 받고, 아프거나 다쳤을 때는 곧바로 가라고 한다. 밥을 안 먹는 것, 설사, 구토, 기운 없음 가운데 어느 것이든 이틀 넘게 이어져도 데려가라고 한다.
 sources: American Society for the Prevention of Cruelty to Animals(ASPCA). General Cat Care(보호자 안내, 게시 연도 표기 없음, 2026년 11월 확인) | https://www.aspca.org/pet-care/cat-care/general-cat-care
 ---
-처음 데려온 고양이를 옮기려고 어미 고양이가 하듯 목덜미를 잡아 든 적 있으시죠? 이 안내는 그렇게 들지 말라고 한다.
+처음 데려온 고양이를 옮기려고 어미 고양이가 하듯 목덜미를 잡아 든 적 있다. 이 안내는 그렇게 들지 말라고 한다.
 
 ## 지금 해 볼 일
 

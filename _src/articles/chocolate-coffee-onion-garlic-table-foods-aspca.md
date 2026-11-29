@@ -14,7 +14,7 @@ sources: American Society for the Prevention of Cruelty to Animals(ASPCA) Poison
 date: 2026-11-26
 publish: yes
 ---
-식탁에 올려 둔 초콜릿 상자를 개가 뜯어 놓은 적 있으시죠? 모임이 잦은 연말에는 사람 음식이 손 닿는 곳에 놓이는 날이 많다.
+식탁에 올려 둔 초콜릿 상자를 개가 뜯어 놓은 적 있다. 모임이 잦은 연말에는 사람 음식이 손 닿는 곳에 놓이는 날이 많다.
 
 ## 지금 해 볼 일
 

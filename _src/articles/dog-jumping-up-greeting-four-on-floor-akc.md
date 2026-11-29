@@ -19,7 +19,7 @@ sources: Merck Veterinary Manual(Dog Owners). Behavior Modification in Dogs | ht
 date: 2026-11-24
 publish: yes
 ---
-현관문이 열리면 개가 손님에게 뛰어올라 당황한 적 있으시죠? 개에게는 자연스러운 인사 행동이라지만 옷에 발자국이 남고, 어르신이나 어린 자녀가 넘어질까 걱정된다.
+현관문이 열리면 개가 손님에게 뛰어올라 당황한 적 있다. 개에게는 자연스러운 인사 행동이라지만 옷에 발자국이 남고, 어르신이나 어린 자녀가 넘어질까 걱정된다.
 
 ## 지금 해 볼 일
 

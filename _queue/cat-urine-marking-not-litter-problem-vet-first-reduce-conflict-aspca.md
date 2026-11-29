@@ -12,7 +12,7 @@ faq: 소변 표시와 화장실 실수는 어떻게 다른가? | 미국동물학
  하지 말아야 할 것은? | 이 안내는 고양이 코를 소변에 문지르지 말고, 고양이에게 물건을 던지지 말고, 암모니아가 든 세제로 닦지 말라고 한다. 소변에 암모니아가 있어 같은 자리로 다시 끌 수 있어서다.
 sources: American Society for the Prevention of Cruelty to Animals(ASPCA). Urine Marking in Cats(보호자 안내, 게시 연도 표기 없음, 2026년 11월 확인) | https://www.aspca.org/pet-care/cat-care/common-cat-behavior-issues/urine-marking-cats
 ---
-화장실은 멀쩡히 쓰는 고양이가 어느 날부터 소파 옆면에 소변 자국을 남겨, 화장실 모래를 바꿔 보고 상자를 하나 더 놓아 봐도 그대로였던 적 있으시죠? 화장실이 싫어서 그러는 것이 아닐 수 있다.
+화장실은 멀쩡히 쓰는 고양이가 어느 날부터 소파 옆면에 소변 자국을 남겨, 화장실 모래를 바꿔 보고 상자를 하나 더 놓아 봐도 그대로였던 적 있다. 화장실이 싫어서 그러는 것이 아닐 수 있다.
 
 ## 지금 해 볼 일
 

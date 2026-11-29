@@ -12,7 +12,7 @@ faq: 병원비를 아끼려면 검진을 줄여도 되나? | 미국동물학대�
  집에서 할 수 있는 일은 무엇인가? | 이 안내는 이 닦기, 발톱 깎기와 빗질, 먹이를 너무 많이 주지 않기를 든다. 사람용 치약은 쓰지 말라고 한다.
 sources: American Society for the Prevention of Cruelty to Animals(ASPCA). Cutting Pet Care Costs(보호자 안내, 2021년 갱신 표기, 2026년 11월 확인) | https://www.aspca.org/pet-care/general-pet-care/cutting-pet-care-costs
 ---
-아이가 멀쩡해 보이는 해에는 검진 예약을 미루고, 그 돈으로 간식이나 사 주자고 생각한 적 있으시죠? 아끼려던 돈이 나중에 더 크게 나갈 수 있다.
+아이가 멀쩡해 보이는 해에는 검진 예약을 미루고, 그 돈으로 간식이나 사 주자고 생각한 적 있다. 아끼려던 돈이 나중에 더 크게 나갈 수 있다.
 
 ## 지금 해 볼 일
 

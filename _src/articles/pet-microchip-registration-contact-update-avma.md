@@ -14,7 +14,7 @@ sources: American Veterinary Medical Association(AVMA). Microchips reunite pets 
 date: 2026-11-28
 publish: yes
 ---
-이사를 하거나 전화번호를 바꾼 뒤, 반려동물 등록 정보도 고쳤는지 기억이 안 나는 적 있으시죠? 칩을 심어 둔 것만으로 마음을 놓고 지내는 집이 많다.
+이사를 하거나 전화번호를 바꾼 뒤, 반려동물 등록 정보도 고쳤는지 기억이 안 나는 적 있다. 칩을 심어 둔 것만으로 마음을 놓고 지내는 집이 많다.
 
 ## 지금 해 볼 일
 

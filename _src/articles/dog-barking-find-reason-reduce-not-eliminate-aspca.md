@@ -14,7 +14,7 @@ sources: American Society for the Prevention of Cruelty to Animals(ASPCA). Barki
 date: 2026-11-29
 publish: yes
 ---
-택배 기사가 복도를 지나갈 때마다 개가 현관으로 달려가 짖어, 「조용히 해」를 하루에도 몇 번씩 외친 적 있으시죠? 외쳐도 다음 날이면 똑같다.
+택배 기사가 복도를 지나갈 때마다 개가 현관으로 달려가 짖어, 「조용히 해」를 하루에도 몇 번씩 외친 적 있다. 외쳐도 다음 날이면 똑같다.
 
 ## 지금 해 볼 일
 

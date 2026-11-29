@@ -14,7 +14,7 @@ sources: American Society for the Prevention of Cruelty to Animals(ASPCA). Meowi
 date: 2026-11-26
 publish: yes
 ---
-아직 날도 밝지 않았는데 고양이가 머리맡에서 울어, 결국 일어나 밥을 준 적 있으시죠? 그렇게 한 번 주고 나면 다음 날에도 같은 시각에 우는 소리가 난다.
+아직 날도 밝지 않았는데 고양이가 머리맡에서 울어, 결국 일어나 밥을 준 적 있다. 그렇게 한 번 주고 나면 다음 날에도 같은 시각에 우는 소리가 난다.
 
 ## 지금 해 볼 일
 

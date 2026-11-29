@@ -14,7 +14,7 @@ sources: American Veterinary Medical Association(AVMA). Walking or running with 
 date: 2026-11-28
 publish: yes
 ---
-「살 좀 빼야겠어요」라는 말을 듣고 온 날, 마음먹고 한 시간을 걸었다가 개가 다음 날 종일 누워만 있던 적 있으시죠? 잘해 주려던 산책이 개에게는 갑작스러운 일이었을 수 있다.
+「살 좀 빼야겠어요」라는 말을 듣고 온 날, 마음먹고 한 시간을 걸었다가 개가 다음 날 종일 누워만 있던 적 있다. 잘해 주려던 산책이 개에게는 갑작스러운 일이었을 수 있다.
 
 ## 지금 해 볼 일
 

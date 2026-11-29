@@ -14,7 +14,7 @@ sources: American Veterinary Medical Association. Cold weather animal safety(보
 date: 2026-11-25
 publish: yes
 ---
-날이 추워지자 개가 이불 속으로 파고들거나, 고양이가 난로 앞을 떠나지 않는 모습을 보신 적 있으시죠? 겨울에는 집 안에서 지내는 시간이 길어져 집 안 채비가 더 중요해진다.
+날이 추워지자 개가 이불 속으로 파고들거나, 고양이가 난로 앞을 떠나지 않는 모습을 본 적 있다. 겨울에는 집 안에서 지내는 시간이 길어져 집 안 채비가 더 중요해진다.
 
 ## 지금 해 볼 일
 

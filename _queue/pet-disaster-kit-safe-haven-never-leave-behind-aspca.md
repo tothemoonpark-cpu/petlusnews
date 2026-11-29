@@ -12,7 +12,7 @@ faq: 대피할 때 반려동물은 어떻게 해야 하나? | 미국동물학대
  가방에는 무엇을 넣나? | 이 안내는 먹이와 물, 그릇, 여분의 목줄, 진료 기록 사본과 필요한 약, 이동장, 담요, 최근 사진 등을 꼽는다. 먹이와 약은 때맞춰 새것으로 바꿔 두라고 한다.
 sources: American Society for the Prevention of Cruelty to Animals(ASPCA). Disaster Preparedness(보호자 안내, 게시 연도 표기 없음, 2026년 11월 확인) | https://www.aspca.org/pet-care/general-pet-care/disaster-preparedness
 ---
-큰비나 불 소식에 "대피하라"는 안내가 뜨면 우리 아이는 어떻게 데리고 나가나, 생각만 하고 넘긴 적 있으시죠? 막상 그때가 오면 이동장이 어디 있는지부터 찾게 된다.
+큰비나 불 소식에 "대피하라"는 안내가 뜨면 우리 아이는 어떻게 데리고 나가나, 생각만 하고 넘긴 적 있다. 막상 그때가 오면 이동장이 어디 있는지부터 찾게 된다.
 
 ## 지금 해 볼 일
 

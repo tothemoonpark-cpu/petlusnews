@@ -12,7 +12,7 @@ faq: 개에게 물은 왜 중요한가? | 미국동물학대방지협회 안내�
  날달걀을 줘도 되나? | 이 안내는 날달걀을 주지 말라고 한다. 날달걀 흰자에 든 물질이 지방과 포도당, 아미노산, 에너지의 대사를 방해한다고 적었다.
 sources: American Society for the Prevention of Cruelty to Animals(ASPCA). Dog Nutrition Tips(보호자 안내, 게시 연도 표기 없음, 2026년 11월 확인) | https://www.aspca.org/pet-care/dog-care/dog-nutrition-tips
 ---
-아침에 나가면서 물그릇을 채웠는데, 저녁에 돌아와 보니 바닥이 말라 있던 적 있으시죠? 개는 물이 없다고 말로 알려 주지 못한다.
+아침에 나가면서 물그릇을 채웠는데, 저녁에 돌아와 보니 바닥이 말라 있던 적 있다. 개는 물이 없다고 말로 알려 주지 못한다.
 
 ## 지금 해 볼 일
 

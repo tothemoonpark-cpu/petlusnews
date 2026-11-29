@@ -12,7 +12,7 @@ faq: 강아지가 손을 무는 것은 문제 행동인가? | 미국동물학대
  발목을 물며 따라오면 어떻게 하나? | 이 안내는 바로 발을 멈추고 당기기 장난감을 꺼내 흔들라고 한다. 강아지가 장난감을 물면 다시 움직인다.
 sources: American Society for the Prevention of Cruelty to Animals(ASPCA). Mouthing, Nipping and Biting in Puppies(보호자 안내, 게시 연도 표기 없음, 2026년 11월 확인) | https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/mouthing-nipping-and-biting-puppies
 ---
-강아지를 쓰다듬으려고 손을 내밀었는데 바늘 같은 이빨이 손등에 박혀, 「아야!」 하고 손을 뺀 적 있으시죠? 처음 몇 주는 귀여워 보이던 행동이 몸집이 커지면서 걱정거리가 된다.
+강아지를 쓰다듬으려고 손을 내밀었는데 바늘 같은 이빨이 손등에 박혀, 「아야!」 하고 손을 뺀 적 있다. 처음 몇 주는 귀여워 보이던 행동이 몸집이 커지면서 걱정거리가 된다.
 
 ## 지금 해 볼 일
 

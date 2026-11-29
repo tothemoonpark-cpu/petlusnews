@@ -39,6 +39,12 @@ for fp in sorted(glob.glob(os.path.join(QUEUE,'*.md'))):
     ok=(meta.get('reviewed','').lower()=='yes' and len(meta.get('review_note','').strip())>=10 and len(meta.get('sources','').strip())>=10 and meta.get('slug') and meta.get('title') and meta.get('summary') and meta.get('section'))
     if not ok:
         warns.append('%s: 게재일 %s 도래했지만 검수 표시(reviewed: yes·review_note·sources) 또는 필수 항목 부족 → 올리지 않음'%(name,pd)); continue
+    # ⛔ 문체 관문(2026-11-29 대표님 지적): 본문은 평어체(~한다·~이다). 「~있으시죠?」 같은 경어 질문·해요체가 있으면 올리지 않는다.
+    sys.path.insert(0,SRC)
+    from style_check import check as _style_check
+    _bad=_style_check(open(fp,encoding='utf-8').read())
+    if _bad:
+        warns.append('%s: 문체 위반(경어 %d곳, 예: %s) → 올리지 않음. 본문을 평어체로 고칠 것'%(name,len(_bad),_bad[0])); continue
     head=set_field(head,'date',TODAY); head=set_field(head,'publish','yes')
     out=os.path.join(ARTS,name)
     say('게재 확정 %s (예정 %s, 실제 %s)'%(name,pd,TODAY))

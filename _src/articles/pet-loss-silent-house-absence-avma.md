@@ -14,7 +14,7 @@ sources: American Veterinary Medical Association. Coping with the loss of a pet(
 date: 2026-11-25
 publish: yes
 ---
-현관문을 열었는데 반기는 소리가 없어 한참 서 계신 적 있으세요? 아이가 떠난 뒤의 집은 같은 집인데도 다르게 느껴질 수 있다.
+현관문을 열었는데 반기는 소리가 없어 한참 서 있던 적 있다. 아이가 떠난 뒤의 집은 같은 집인데도 다르게 느껴질 수 있다.
 
 ## 지금 해 볼 일
 

@@ -12,7 +12,7 @@ faq: 건강한 고양이 잇몸은 어떤 모습인가? | 미국동물학대방�
  입냄새가 유난히 심하면? | 이 안내는 입에서 평소와 다르게 강한 냄새가 나면 소화기 문제나 치은염 같은 잇몸 문제가 있을 수 있으니 수의사에게 진찰받으라고 적었다.
 sources: American Society for the Prevention of Cruelty to Animals(ASPCA). Cat Grooming Tips(보호자 안내, 게시 연도 표기 없음, 2026년 11월 확인) | https://www.aspca.org/pet-care/cat-care/cat-grooming-tips
 ---
-고양이가 하품할 때 훅 끼치는 냄새에 얼굴을 돌리면서도, 입안을 제대로 들여다본 적은 없으시죠? 밥을 잘 먹으니 괜찮겠거니 하고 넘기기 쉽다.
+고양이가 하품할 때 훅 끼치는 냄새에 얼굴을 돌리면서도, 입안을 제대로 들여다본 적은 없다. 밥을 잘 먹으니 괜찮겠거니 하고 넘기기 쉽다.
 
 ## 지금 해 볼 일
 

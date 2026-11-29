@@ -12,7 +12,7 @@ faq: 떠나보낸 지 한참 됐는데 아직 실감이 안 나는 것은 이상
  애도에는 정해진 단계가 있나? | 이 안내는 애도의 여정이 정해진 틀이나 단계의 순서를 따르지 않는다고 말한다.
 sources: American Veterinary Medical Association(AVMA). Coping with the loss of a pet(보호자 안내, AVMA 소책자 Pet Loss and Grief 바탕, 게시 연도 표기 없음, 2026년 11월 확인) | https://www.avma.org/resources-tools/pet-owners/petcare/coping-loss-pet
 ---
-누가 「이제 좀 괜찮아?」 하고 물으면 「응, 괜찮아」 하고 웃어 넘기고, 집에 돌아와 불을 켜기 전에 한참 서 있던 적 있으시죠? 빨리 예전으로 돌아가야 한다는 마음이 슬픔을 서랍에 밀어 넣게 한다.
+누가 「이제 좀 괜찮아?」 하고 물으면 「응, 괜찮아」 하고 웃어 넘기고, 집에 돌아와 불을 켜기 전에 한참 서 있던 적 있다. 빨리 예전으로 돌아가야 한다는 마음이 슬픔을 서랍에 밀어 넣게 한다.
 
 ## 지금 해 볼 일
 

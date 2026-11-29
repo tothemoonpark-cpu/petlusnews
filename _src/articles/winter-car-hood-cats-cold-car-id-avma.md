@@ -14,7 +14,7 @@ sources: American Veterinary Medical Association. Cold weather animal safety(보
 date: 2026-11-26
 publish: yes
 ---
-추운 아침, 급하게 차에 올라 바로 시동을 거신 적 있으시죠? 밖에서 지내는 고양이에게는 막 식어 가는 엔진이 따뜻한 쉼터로 보일 수 있다.
+추운 아침, 급하게 차에 올라 바로 시동을 건 적 있다. 밖에서 지내는 고양이에게는 막 식어 가는 엔진이 따뜻한 쉼터로 보일 수 있다.
 
 ## 지금 해 볼 일
 

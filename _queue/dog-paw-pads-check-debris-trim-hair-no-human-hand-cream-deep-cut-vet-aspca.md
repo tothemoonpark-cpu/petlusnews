@@ -12,7 +12,7 @@ faq: 개 발바닥은 무엇을 살피나? | 미국동물학대방지협회 안�
  발을 베었으면 어떻게 하나? | 이 안내는 개가 유리나 다른 것을 밟아 베이는 일이 드물지 않다고 하고, 깊게 벤 상처는 수의사에게 치료받으라고 한다.
 sources: American Society for the Prevention of Cruelty to Animals(ASPCA). Dog Grooming Tips(보호자 안내, 게시 연도 표기 없음, 2026년 11월 확인) | https://www.aspca.org/pet-care/dog-care/dog-grooming-tips
 ---
-산책에서 돌아온 개가 한쪽 발을 자꾸 핥아 들여다봤더니, 발가락 사이에 작은 돌이 끼어 있던 적 있으시죠? 개는 발이 불편하다고 말하지 못하고 핥을 뿐이다.
+산책에서 돌아온 개가 한쪽 발을 자꾸 핥아 들여다봤더니, 발가락 사이에 작은 돌이 끼어 있던 적 있다. 개는 발이 불편하다고 말하지 못하고 핥을 뿐이다.
 
 ## 지금 해 볼 일
 

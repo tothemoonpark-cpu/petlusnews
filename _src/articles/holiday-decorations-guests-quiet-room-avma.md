@@ -14,7 +14,7 @@ sources: American Veterinary Medical Association(AVMA). Winter holiday pet safet
 date: 2026-11-29
 publish: yes
 ---
-트리를 세운 날, 고양이가 반짝이 줄을 물고 달아나 온 집을 쫓아다닌 적 있으시죠? 손님이 몰려온 날에는 개가 종일 헐떡이며 현관만 바라보기도 한다.
+트리를 세운 날, 고양이가 반짝이 줄을 물고 달아나 온 집을 쫓아다닌 적 있다. 손님이 몰려온 날에는 개가 종일 헐떡이며 현관만 바라보기도 한다.
 
 ## 지금 해 볼 일
 

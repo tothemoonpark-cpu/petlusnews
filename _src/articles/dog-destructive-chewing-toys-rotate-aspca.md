@@ -14,7 +14,7 @@ sources: American Society for the Prevention of Cruelty to Animals(ASPCA). Destr
 date: 2026-11-25
 publish: yes
 ---
-퇴근해 보니 새 신발 한 짝이 너덜너덜해져 있던 적 있으시죠? 속상하지만, 개에게 씹는 일은 세상을 알아 가는 정상적인 행동이다.
+퇴근해 보니 새 신발 한 짝이 너덜너덜해져 있던 적 있다. 속상하지만, 개에게 씹는 일은 세상을 알아 가는 정상적인 행동이다.
 
 ## 지금 해 볼 일
 

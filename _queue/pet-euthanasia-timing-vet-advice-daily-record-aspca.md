@@ -1,5 +1,5 @@
 ---
-publish_date: 2026-12-04
+publish_date: 2026-12-05
 reviewed: yes
 review_note: [12/02] 미국동물학대방지협회(ASPCA) 안내 「End of Life Care」 원문 가운데 「Is Your Pet In Pain?」「Considering Euthanasia」 대목을 직접 읽고 그 안에 있는 내용만 씀. 퍼플렉시티(https://www.perplexity.ai/session/fc059b8c-b879-400f-adda-45ae6155fcb2)로 문장별 대조 → 11개 모두 원문에 근거가 있다고 확인, 표현 지적 3건(통증이 있다면으로 좁히기, 관찰하고 기록하기, 혼자 있으려 하고로 바꾸기)을 원문에서 확인하고 모두 반영. 10~20초는 원문이 시간의 기산점을 밝히지 않아 「약 10~20초가 걸린다고 적었다」까지만 옮김. Claude 재검수 끝.
 title: 안락사를 생각하는 때, 수의사와 함께 시기를 가늠하는 법

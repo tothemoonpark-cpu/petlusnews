@@ -11,6 +11,8 @@ faq: 다 자란 고양이는 하루 몇 번 먹이나? | 미국동물학대방�
  그릇에 늘 채워 두는 방식은 안 되나? | 같은 안내는 이 방식이 상하지 않는 건사료에 가장 알맞다고 하면서도, 이렇게 먹이면 지나치게 먹어 비만이 될 수 있는 고양이도 있다고 적었다.
  고양이에게 우유를 줘도 되나? | 이 안내는 우유를 간식이나 물 대신으로 주지 말라고 한다. 고양이는 우유의 젖당을 분해하는 효소가 많지 않아 토하거나 설사할 수 있어서다.
 sources: American Society for the Prevention of Cruelty to Animals(ASPCA). Cat Nutrition Tips(보호자 안내, 게시 연도 표기 없음, 2026년 11월 확인) | https://www.aspca.org/pet-care/cat-care/cat-nutrition-tips
+date: 2026-12-02
+publish: yes
 ---
 출근 전에 사료 봉지를 기울여 그릇에 수북이 부어 놓고, 저녁에 돌아와 그릇이 비어 있으면 또 붓는 식으로 먹인 적 있다. 하루에 얼마를 먹었는지 정작 아무도 모른다.
 

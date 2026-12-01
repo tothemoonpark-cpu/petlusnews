@@ -11,6 +11,8 @@ faq: 고양이 발톱은 어디까지 자르나? | 미국동물학대방지협�
  한 번에 몇 개까지 깎나? | 같은 안내는 고양이가 편해질 때까지는 한 자리에서 두 개 넘게 깎지 말라고 한다. 모든 발톱을 한 번에 깎으려 하지 말라고도 적었다.
  고양이가 버티면 어떻게 하나? | 이 안내는 목소리를 높이거나 벌주지 말라고 한다. 고양이가 흥분했거나 사람이 화가 났을 때는 깎지 않고, 계속 거부하면 수의사나 미용사에게 도움을 청한다.
 sources: American Society for the Prevention of Cruelty to Animals(ASPCA). Cat Grooming Tips(보호자 안내, 게시 연도 표기 없음, 2026년 11월 확인) | https://www.aspca.org/pet-care/cat-care/cat-grooming-tips
+date: 2026-12-02
+publish: yes
 ---
 발톱깎이를 꺼내는 순간 고양이가 침대 밑으로 사라지고, 결국 수건으로 싸서 붙잡고 깎은 적 있다. 그렇게 한 번 치르고 나면 다음번은 더 어려워진다.
 

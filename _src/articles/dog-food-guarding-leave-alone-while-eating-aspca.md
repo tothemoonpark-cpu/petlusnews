@@ -11,6 +11,8 @@ faq: 밥 먹을 때 으르렁거리는 것은 고쳐야 하는 문제인가? | �
  어떤 집에서는 꼭 도움을 받아야 하나? | 같은 안내는 자녀가 있는 집이라면 받아들일 수 없을 만큼 위험해진다고 한다. 자녀는 개의 경고 신호를 알아채기 어렵고 개 곁에서 조심성 없이 행동하기 쉬워 물릴 가능성이 높아서다.
  혼자 훈련해 봐도 되나? | 이 안내는 개가 물 것 같다고 생각되면 혼자 해결하려 하지 말라고 한다. 특히 문 적이 있거나 물려고 한 적이 있으면 행동 전문가와 상의하라고 적었다.
 sources: American Society for the Prevention of Cruelty to Animals(ASPCA). Food Guarding(보호자 안내, 게시 연도 표기 없음, 2026년 11월 확인) | https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/food-guarding
+date: 2026-12-02
+publish: yes
 ---
 개가 밥을 먹는데 옆을 지나가다 낮게 으르렁거리는 소리를 듣고, 「어디 주인한테!」 하며 그릇을 뺏어 본 적 있다. 버릇을 잡으려던 일이 다음 식사 때 더 큰 으르렁거림으로 돌아오기도 한다.
 

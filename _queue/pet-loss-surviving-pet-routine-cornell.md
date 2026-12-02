@@ -1,3 +1,4 @@
+---
 publish_date: 2026-12-04
 reviewed: yes
 review_note: [12/01 04:40 KST] 미국 코넬대 수의과대학 보호자 안내 「Pet Loss Resources and Support」의 「Grief in companion animals」 절 원문을 직접 읽고 씀(FAQ 쪽 답변은 접힌 상태라 쓰지 않음). 퍼플렉시티(https://www.perplexity.ai/session/ac97ccb2-bf53-47f9-bc70-f5c98dad3f1a) 9문장 대조 → 5번 「말투」가 원문보다 구체화됐다는 지적을 반영해 고침, 2번·4번은 원문 표현에 맞게 다듬음, 나머지 사실. Claude 재검수 마침(금지어·상담과 맞세우는 표현 없음).

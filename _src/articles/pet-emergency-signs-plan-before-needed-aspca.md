@@ -11,6 +11,8 @@ faq: 어떤 모습이 보이면 응급 진료가 필요한가? | 미국동물학
  다친 아이를 옮길 때 무엇을 조심하나? | 같은 안내는 심하게 다친 반려동물이 보호자에게 공격적으로 굴 수 있으니 먼저 자신이 다치지 않게 하라고 한다. 척추를 다쳤을 수 있으니 목과 등을 받쳐 준다.
  집에서 하는 응급 처치로 충분한가? | 이 안내는 대부분의 응급 상황에 바로 수의사의 진료가 필요하다고 한다. 응급 처치는 병원으로 옮길 수 있도록 상태를 안정시키는 데 도움이 될 수 있는 것이라고 적었다.
 sources: American Society for the Prevention of Cruelty to Animals(ASPCA). Emergency Care for Your Pet(보호자 안내, 게시 연도 표기 없음, 2026년 11월 확인) | https://www.aspca.org/pet-care/general-pet-care/emergency-care-your-pet
+date: 2026-12-03
+publish: yes
 ---
 한밤에 아이가 갑자기 쓰러졌는데, 다니던 병원은 불이 꺼져 있고 떨리는 손으로 「24시 동물병원」을 검색하던 적 있다. 그 몇 분이 가장 길게 느껴진다.
 

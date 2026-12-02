@@ -11,6 +11,8 @@ faq: 없어진 것을 알았을 때 가장 먼저 할 일은? | 미국동물학�
  어디에 연락해야 하나? | 같은 안내는 지역의 동물 관리 기관, 동물병원, 보호소, 구조 단체에 전화하라고 한다. 보호소에는 날마다 확인하고, 사진을 들고 직접 찾아가라고 적었다.
  전단은 어떻게 만드나? | 이 안내는 멀리서도 읽히는 크고 굵은 제목과 최근 사진을 넣고, 품종·성별·색·나이·체중·특징과 마지막으로 본 때와 곳을 적으라고 한다. 전화번호는 두 개를 적는다.
 sources: American Society for the Prevention of Cruelty to Animals(ASPCA). Finding a Lost Pet(보호자 안내, 게시 연도 표기 없음, 2026년 11월 확인) | https://www.aspca.org/pet-care/general-pet-care/finding-lost-pet
+date: 2026-12-03
+publish: yes
 ---
 택배를 받느라 현관문을 잠깐 열어 둔 사이 고양이가 보이지 않아, 신발도 제대로 못 신고 골목으로 뛰어나간 적 있다. 정작 고양이는 옷장 안 이불 사이에서 자고 있었을 수도 있다.
 

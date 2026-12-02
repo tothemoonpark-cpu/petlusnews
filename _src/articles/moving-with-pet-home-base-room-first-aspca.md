@@ -11,6 +11,8 @@ faq: 이삿날 반려동물은 어디에 두나? | 미국동물학대방지협�
  새집에 도착하면 바로 돌아다니게 해도 되나? | 같은 안내는 낯선 새 공간이 반려동물에게 버거울 수 있다고 한다. 먼저 방 하나에 익숙해지게 하고, 편안해 보이면 일부 문은 닫아 둔 채 다른 방을 차츰 보여 주라고 적었다.
  고양이 화장실 자리는 어떻게 옮기나? | 이 안내는 근거지 방에 둔 화장실을 시간을 두고 천천히 옮기라고 한다. 날마다 조금씩 옮기는 방법을 든다.
 sources: American Society for the Prevention of Cruelty to Animals(ASPCA). Moving With Your Pet(보호자 안내, 게시 연도 표기 없음, 2026년 11월 확인) | https://www.aspca.org/pet-care/general-pet-care/moving-your-pet
+date: 2026-12-03
+publish: yes
 ---
 이삿짐이 다 들어온 저녁, 「이제 네 집이야」 하며 이동장 문을 열어 줬는데 고양이가 싱크대 밑으로 들어가 이틀을 나오지 않은 적 있다. 넓어진 집이 고양이에게는 온통 낯선 냄새였을 것이다.
 

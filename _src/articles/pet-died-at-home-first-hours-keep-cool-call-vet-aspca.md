@@ -11,6 +11,8 @@ faq: 집에서 떠났을 때 가장 먼저 무엇을 하나? | 미국동물학�
  얼마 동안 집에 둘 수 있나? | 같은 안내는 잘 식힌 몸은 24시간까지 둘 수 있지만 다른 곳으로 빨리 옮길수록 좋다고 적었다.
  슬픔이 오래가면 어떻게 하나? | 이 안내는 사랑하던 반려동물을 잃은 뒤의 여러 모습의 슬픔이 자연스럽다고 하고, 심한 슬픔의 증상이 이어지면 의사와 상의하는 것이 가장 좋다고 한다.
 sources: American Society for the Prevention of Cruelty to Animals(ASPCA). End of Life Care(보호자 안내, 게시 연도 표기 없음, 2026년 11월 확인) | https://www.aspca.org/pet-care/general-pet-care/end-life-care
+date: 2026-12-03
+publish: yes
 ---
 아침에 일어나 보니 아이가 자던 자리에서 움직이지 않아, 무엇부터 해야 할지 몰라 한참을 그 곁에 앉아 있었다는 이야기를 들어 본 적 있다. 그 순간에는 누구에게 전화해야 하는지조차 떠오르지 않을 수 있다.
 

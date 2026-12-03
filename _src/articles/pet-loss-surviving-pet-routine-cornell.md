@@ -11,6 +11,8 @@ faq: 남은 아이도 애도하나? | 코넬 수의과대학 안내는 반려동
  남은 아이가 보일 수 있는 변화는? | 관심을 더 자주 구하고, 주변 자극에 더 예민해지고, 불안해 보이거나 위축된 모습을 보이고, 먹기·놀기·잠자기 같은 일상이 달라질 수 있다고 안내한다.
  언제 병원에 가야 하나? | 변화가 계속되면 애도 탓이라고 단정하지 말고 수의사의 신체검사를 받으라고 한다. 특히 먹거나 마시지 않거나, 소변이나 대변이 달라졌거나, 집 안에 실수를 하면 더 신경 써야 한다고 한다.
 sources: Cornell University College of Veterinary Medicine. Pet Loss Resources and Support(보호자 안내 「Grief in companion animals」 절, 게시 연도 표기 없음, 2026년 12월 확인) | https://www.vet.cornell.edu/impact/community-impact/pet-loss-resources-and-support
+date: 2026-12-04
+publish: yes
 ---
 한 아이를 떠나보낸 집에서 남은 아이가 평소와 다르게 보일 때가 있다. 자꾸 곁에 붙어 있거나, 구석에서 나오지 않거나, 밥을 먹는 모습이 달라졌다.
 

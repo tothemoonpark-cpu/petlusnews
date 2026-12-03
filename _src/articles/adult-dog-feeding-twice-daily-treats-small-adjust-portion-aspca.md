@@ -11,6 +11,8 @@ faq: 다 자란 개는 하루에 몇 번 주나? | 미국동물학대방지협�
  양은 어떻게 정하나? | 같은 안내는 몸집과 쓰는 힘에 맞추라고 하고, 우리 개에게 맞는 양을 알아 가면서 조절해야 할 수 있다고 한다. 급여 시간과 먹이 종류는 늘 수의사와 상의하라고 적었다.
  간식은 얼마나 줘도 되나? | 이 안내는 간식을 적당히 주고 하루 먹는 양의 5퍼센트 이하로 두라고 한다. 훈련할 때 쓰는 간식은 줄 수 있는 가장 작은 조각으로 쓰라고 한다.
 sources: American Society for the Prevention of Cruelty to Animals(ASPCA). Dog Nutrition Tips(보호자 안내, 게시 연도 표기 없음, 2026년 11월 확인) | https://www.aspca.org/pet-care/dog-care/dog-nutrition-tips
+date: 2026-12-04
+publish: yes
 ---
 사료 봉지 뒤의 표를 보고 한 컵을 떠 주면서, 종일 누워 지내는 우리 개에게 이 양이 맞는지 궁금했던 적 있다. 같은 몸무게라도 날마다 뛰는 개와 주로 집에 있는 개는 필요한 양이 다르다.
 

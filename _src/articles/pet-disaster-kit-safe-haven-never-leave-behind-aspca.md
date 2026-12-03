@@ -11,6 +11,8 @@ faq: 대피할 때 반려동물은 어떻게 해야 하나? | 미국동물학대
  갈 곳은 어떻게 정하나? | 같은 안내는 모든 대피소가 반려동물을 받지는 않으니 미리 정해 두라고 한다. 동물병원에 맡길 만한 곳을 묻고, 지역 보호소에 물어보고, 사는 곳 밖의 반려동물 동반 숙소와 친구·친척 집을 알아 두라고 한다.
  가방에는 무엇을 넣나? | 이 안내는 먹이와 물, 그릇, 여분의 목줄, 진료 기록 사본과 필요한 약, 이동장, 담요, 최근 사진 등을 꼽는다. 먹이와 약은 때맞춰 새것으로 바꿔 두라고 한다.
 sources: American Society for the Prevention of Cruelty to Animals(ASPCA). Disaster Preparedness(보호자 안내, 게시 연도 표기 없음, 2026년 11월 확인) | https://www.aspca.org/pet-care/general-pet-care/disaster-preparedness
+date: 2026-12-04
+publish: yes
 ---
 큰비나 불 소식에 "대피하라"는 안내가 뜨면 우리 아이는 어떻게 데리고 나가나, 생각만 하고 넘긴 적 있다. 막상 그때가 오면 이동장이 어디 있는지부터 찾게 된다.
 

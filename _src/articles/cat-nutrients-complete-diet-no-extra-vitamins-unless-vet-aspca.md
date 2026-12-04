@@ -11,6 +11,8 @@ faq: 고양이에게 영양제를 따로 먹여야 하나? | 미국동물학대�
  고양이에게 가장 중요한 영양소는 무엇인가? | 같은 안내는 물이 가장 중요한 영양소라고 한다. 먹이로 물을 일부 채울 수 있지만, 깨끗하고 신선한 물을 늘 마실 수 있게 해야 한다고 한다.
  타우린은 왜 중요한가? | 이 안내는 타우린이 고양이에게 꼭 필요한 아미노산이며 눈과 심장의 병을 막는 데 필요하다고 적었다. 고기, 달걀, 생선 같은 동물성 먹이에만 들어 있다고 한다.
 sources: American Society for the Prevention of Cruelty to Animals(ASPCA). Cat Nutrition Tips(보호자 안내, 게시 연도 표기 없음, 2026년 11월 확인) | https://www.aspca.org/pet-care/cat-care/cat-nutrition-tips
+date: 2026-12-05
+publish: yes
 ---
 고양이 사료를 사러 갔다가 옆 선반의 영양제를 보고, 우리 고양이도 뭔가 더 챙겨 줘야 하나 망설인 적 있다. 더 주는 것이 늘 더 좋은 것은 아니다.
 

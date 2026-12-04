@@ -11,6 +11,8 @@ faq: 겨울 산책 뒤에는 무엇을 하나? | 미국동물학대방지협회 
  겨울에 목욕은 얼마나 시키나? | 같은 안내는 추운 동안에는 되도록 적게 씻기라고 한다. 너무 자주 씻기면 피부에 꼭 필요한 기름이 없어져 피부가 마르고 일어날 가능성이 커진다고 적었다.
  겨울에 털을 짧게 밀어도 되나? | 이 안내는 겨울에 개의 털을 살갗이 보이도록 밀지 말라고 한다. 긴 털이 더 따뜻하게 해 준다는 것이다. 털이 긴 개는 얼음 덩이와 소금이 덜 달라붙도록 다듬기만 하라고 한다.
 sources: American Society for the Prevention of Cruelty to Animals(ASPCA). Cold Weather Safety Tips(보호자 안내, 게시 연도 표기 없음, 2026년 11월 확인) | https://www.aspca.org/pet-care/general-pet-care/cold-weather-safety-tips
+date: 2026-12-05
+publish: yes
 ---
 눈 온 날 산책을 다녀온 개가 현관에 앉아 발을 자꾸 핥는 것을 본 적 있다. 길에 뿌린 제설제가 발에 묻어 있었을 수 있다.
 

@@ -11,6 +11,8 @@ faq: 안락사는 어떻게 이뤄지나? | 미국동물학대방지협회 안�
  시기는 누가 정하나? | 같은 안내는 수의사가 가장 좋은 조언자라고 한다. 검사로 얻는 정보가 보호자가 보는 것보다 정확한 경우가 많고, 보호자는 슬픔이 두려워 시기를 미루곤 한다고 적었다.
  아이의 하루를 기록하면 도움이 되나? | 이 안내는 아이의 일상 활동을 관찰하고 정확히 기록해 두면 결정에 도움이 될 수 있다고 한다.
 sources: American Society for the Prevention of Cruelty to Animals(ASPCA). End of Life Care(보호자 안내, 게시 연도 표기 없음, 2026년 12월 확인) | https://www.aspca.org/pet-care/general-pet-care/end-life-care
+date: 2026-12-05
+publish: yes
 ---
 아이가 아픈 지 오래되었을 때, 언제가 마지막 선택을 생각할 때인지 몰라 밤마다 같은 질문을 하게 된다는 이야기를 들어 본 적 있다. 답을 혼자 내려야 한다고 느끼면 더 무거워진다.
 

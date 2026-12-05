@@ -11,6 +11,8 @@ faq: 개는 정말 갑자기 무나? | 미국동물학대방지협회 안내는 
  공격 행동이 있었다면 가장 먼저 무엇을 하나? | 같은 안내는 다른 어떤 것을 하기 전에 수의사에게 데려가 행동을 일으키거나 더 나쁘게 할 수 있는 몸의 문제를 가려내는 것이 매우 중요하다고 한다.
  고칠 수 있나? | 이 안내는 일부 공격 행동은 횟수를 줄이고 때로는 없앨 수 있다고 하면서도, 완전히 고쳐진다는 보장은 없다고 한다. 많은 경우 계기가 되는 상황이나 사람, 물건에 닿는 일을 줄여 관리하는 것이 유일한 방법이라고 적었다.
 sources: American Society for the Prevention of Cruelty to Animals(ASPCA). Aggression(보호자 안내, 게시 연도 표기 없음, 2026년 11월 확인) | https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/aggression
+date: 2026-12-06
+publish: yes
 ---
 소파에서 자던 개를 옮기려고 손을 뻗었다가 낮게 으르렁거리는 소리를 듣고, 얘가 왜 갑자기 이러나 싶어 놀란 적 있다. 개에게는 갑자기가 아니었을 수 있다.
 

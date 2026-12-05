@@ -11,6 +11,8 @@ faq: 벼룩이 있는지 어떻게 알아보나? | 미국동물학대방지협�
  집 안에서만 사는 고양이도 다뤄야 하나? | 같은 안내는 집 안에서 사는 고양이와 밖에 나가는 고양이를 포함해 모든 반려동물이 벼룩 치료를 받고, 환경에도 벼룩을 없애는 조치를 하는 것이 중요하다고 한다.
  개에게 쓰는 제품을 고양이에게 써도 되나? | 이 안내는 개용으로 만든 제품을 고양이에게 쓰지 않는 것이 매우 중요하다고 적었다.
 sources: American Society for the Prevention of Cruelty to Animals(ASPCA). Fleas and Ticks(보호자 안내, 게시 연도 표기 없음, 2026년 11월 확인) | https://www.aspca.org/pet-care/general-pet-care/fleas-and-ticks
+date: 2026-12-06
+publish: yes
 ---
 겨울인데도 고양이가 목덜미를 자꾸 긁어, 건조해서 그런가 하고 넘긴 적 있다. 집 안에서만 사는 아이라 벼룩일 리 없다고 여기기 쉽다.
 

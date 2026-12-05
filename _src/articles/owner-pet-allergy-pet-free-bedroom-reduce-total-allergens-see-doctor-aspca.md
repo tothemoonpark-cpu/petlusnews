@@ -11,6 +11,8 @@ faq: 반려동물 알레르기가 있으면 헤어져야 하나? | 미국동물�
  털이 짧은 품종은 괜찮은가? | 같은 안내는 사람이 알레르기를 일으키지 않는 종이나 품종은 없고, 털의 길이와 종류는 알레르기에 영향을 주지도 막아 주지도 않는다고 한다.
  가장 먼저 해 볼 일은 무엇인가? | 이 안내는 알레르기 원인이 없는 방을 하나 만들라고 하고, 침실이 대개 가장 알맞다고 한다. 반려동물이 그 방에 들어오지 않게 하면 밤마다 원인에서 벗어난 시간을 얻을 수 있다는 것이다.
 sources: American Society for the Prevention of Cruelty to Animals(ASPCA). Are You Allergic to Your Pet?(보호자 안내, 게시 연도 표기 없음, 2026년 11월 확인) | https://www.aspca.org/pet-care/general-pet-care/are-you-allergic-your-pet
+date: 2026-12-06
+publish: yes
 ---
 고양이를 안고 난 뒤 눈이 가렵고 재채기가 이어져, 병원에서 "고양이 알레르기"라는 말을 듣고 한참을 멍하니 있었던 적 있다. 아이와 헤어지는 것부터 떠올리게 되지만, 그 전에 해 볼 일들이 있다.
 

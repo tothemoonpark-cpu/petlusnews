@@ -11,6 +11,8 @@ faq: 슬픔은 마음에만 오나? | 코넬 수의과대학 안내는 슬픔이
  슬픔에는 정해진 기간이 있나? | 같은 안내는 반려동물을 잃은 슬픔에 정해진 기간이나 정상적인 방식이 없다고 한다. 슬픔은 곧게 가기보다 굽은 길처럼 뒷걸음질도 있을 수 있다고 적었다.
  슬픔을 나누고 싶을 땐 어떻게 하나? | 이 안내는 슬픔의 의미를 이해해 주는 사람 곁에 있고, 말·글·예술 활동으로 표현해 보고, 펫로스 상담 전화나 온라인 모임, 책, 애도 상담가 같은 자원을 써 보라고 한다.
 sources: Cornell University College of Veterinary Medicine. Pet Loss Resources and Support(보호자 안내 「The experience of grieving」·「Suggestions for coping」 절, 게시 연도 표기 없음, 2026년 12월 확인) | https://www.vet.cornell.edu/impact/community-impact/pet-loss-resources-and-support
+date: 2026-12-06
+publish: yes
 ---
 아이를 떠나보낸 뒤 밥맛이 없어지고, 잠을 설치고, 해야 할 일에 집중이 되지 않는 사람이 있다. 슬픔이 마음에만 오는 것은 아니다.
 

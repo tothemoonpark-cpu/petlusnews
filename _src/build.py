@@ -254,6 +254,9 @@ def body_html(b):
         blk=blk.strip()
         if not blk: continue
         if blk.startswith('## '): out.append('<h3>'+html.escape(blk[3:])+'</h3>')
+        elif re.match(r'^!\[(.*?)\]\((/img/[\w./-]+)\)$',blk):  # 261205 인터뷰 기사용: 사진 한 장(설명은 사진 아래)
+            _m=re.match(r'^!\[(.*?)\]\((/img/[\w./-]+)\)$',blk); out.append('<figure style="margin:1.4em 0;text-align:center"><img src="'+_m.group(2)+'" alt="'+html.escape(_m.group(1),quote=True)+'" loading="lazy" style="max-width:100%;height:auto;border-radius:6px"><figcaption style="font-size:.85em;color:#666;margin-top:.4em">'+html.escape(_m.group(1))+'</figcaption></figure>')
+        elif blk.startswith('Q. ') and '\n' not in blk: out.append('<p><strong>'+html.escape(blk)+'</strong></p>')  # 261205 인터뷰 질문 줄은 굵게
         else: out.append('<p>'+'<br>'.join(html.escape(l) for l in blk.split('\n'))+'</p>')
     return '\n'.join(out)
 arts=[]

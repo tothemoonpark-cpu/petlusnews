@@ -43,7 +43,7 @@ for fp in sorted(glob.glob(os.path.join(QUEUE,'*.md'))):
     sys.path.insert(0,SRC)
     from style_check import check as _style_check
     _bad=_style_check(open(fp,encoding='utf-8').read())
-    if _bad:
+    if _bad and (meta.get('format','') or '').strip()!='interview':  # 261205 인터뷰 기사(format: interview)는 답변이 인터뷰이의 말이라 경어 검사에서 뺀다
         warns.append('%s: 문체 위반(경어 %d곳, 예: %s) → 올리지 않음. 본문을 평어체로 고칠 것'%(name,len(_bad),_bad[0])); continue
     head=set_field(head,'date',TODAY); head=set_field(head,'publish','yes')
     out=os.path.join(ARTS,name)

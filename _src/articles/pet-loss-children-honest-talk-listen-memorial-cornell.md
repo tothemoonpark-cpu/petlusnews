@@ -11,6 +11,8 @@ faq: 자녀에게 반려동물의 죽음을 말해야 하나? | 코넬 수의과
  아이 앞에서 슬퍼해도 되나? | 같은 안내는 자녀가 보호자의 슬픈 모습을 보아도 괜찮고, 자녀도 감정을 표현하게 두라고 한다.
  자녀와 함께 할 수 있는 일은? | 이 안내는 그림 그리기, 이야기 쓰기, 추억 나누기 같은 창의적인 활동으로 반려동물을 기리는 일에 자녀가 함께하면 자녀와 가족 모두에게 치유가 될 수 있다고 한다.
 sources: Cornell University College of Veterinary Medicine. Pet Loss Resources and Support(보호자 안내 「Children and pet loss」 절, 게시 연도 표기 없음, 2026년 12월 확인) | https://www.vet.cornell.edu/impact/community-impact/pet-loss-resources-and-support
+date: 2026-12-07
+publish: yes
 ---
 반려동물이 아프거나 세상을 떠났을 때, 자녀에게 어떻게 말해야 할지 몰라 입을 닫는 보호자가 있다. 코넬 수의과대학의 안내는 숨기기보다 함께 이야기하라고 한다.
 

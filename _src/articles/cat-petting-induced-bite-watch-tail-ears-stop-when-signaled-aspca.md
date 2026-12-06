@@ -11,6 +11,8 @@ faq: 고양이는 왜 쓰다듬다가 무나? | 미국동물학대방지협회 �
  물기 전에 어떤 신호가 있나? | 같은 안내는 사람 손 쪽으로 머리를 빠르게 돌리는 것, 꼬리를 떨거나 탁탁 치는 것, 귀를 납작하게 하거나 앞뒤로 돌리는 것, 가만히 있지 못하는 것, 동공이 커지는 것을 든다.
  신호가 보이면 어떻게 하나? | 이 안내는 고양이가 쓰다듬기를 그만하라고 신호할 때 가장 좋은 대응은 그냥 멈추는 것이라고 한다.
 sources: American Society for the Prevention of Cruelty to Animals(ASPCA). Aggression in Cats(보호자 안내, 게시 연도 표기 없음, 2026년 11월 확인) | https://www.aspca.org/pet-care/cat-care/common-cat-behavior-issues/aggression-cats
+date: 2026-12-07
+publish: yes
 ---
 무릎 위에서 그르렁거리던 고양이가 갑자기 손을 살짝 물고는 뛰어내려 가 버려, 내가 뭘 잘못했나 싶었던 적 있다. 고양이는 물기 전에 이미 몇 번 말을 했을 수 있다.
 

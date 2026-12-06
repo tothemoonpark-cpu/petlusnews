@@ -11,6 +11,8 @@ faq: 중성화 수술 뒤에 무엇을 조심하나? | 미국동물학대방지�
  어떤 때 병원에 연락하나? | 같은 안내는 수술 자리가 붉거나 붓거나 진물이 나거나 벌어졌을 때, 그리고 기운이 없거나 밥을 덜 먹거나 토하거나 설사를 할 때 수의사에게 연락하라고 한다.
  중성화를 하면 살이 찌나? | 이 안내는 중성화가 살찌게 하는 것이 아니라고 한다. 살이 붙는 것은 운동이 모자라고 너무 많이 먹어서이며, 운동을 이어 가고 먹는 양을 살피면 몸매를 지킬 수 있다고 적었다.
 sources: American Society for the Prevention of Cruelty to Animals(ASPCA). Spay/Neuter Your Pet(보호자 안내, 게시 연도 표기 없음, 2026년 11월 확인) | https://www.aspca.org/pet-care/general-pet-care/spayneuter-your-pet
+date: 2026-12-07
+publish: yes
 ---
 중성화 수술을 마친 아이를 안고 집에 왔는데, 넥카라를 답답해하며 낑낑대는 모습이 안쓰러워 잠깐 벗겨 준 적 있다. 그 잠깐 사이에 수술 자리를 핥는 일이 생긴다.
 

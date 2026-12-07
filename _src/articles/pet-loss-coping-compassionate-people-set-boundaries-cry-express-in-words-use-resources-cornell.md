@@ -11,6 +11,8 @@ faq: 슬픔을 이해하지 못하는 사람은 어떻게 대하나? | 미국 �
  울어도 괜찮은가? | 같은 안내는 스스로 울도록 허락하라고 하며, 눈물은 마음이 벅찰 때 감정을 내보내 준다고 적었다.
  도움은 어디서 받을 수 있나? | 이 안내는 누구도 슬픔을 혼자 마주할 필요가 없다고 하며, 펫로스 상담 전화, 온라인 모임, 책, 애도 상담사 같은 자원을 이용하라고 권한다.
 sources: Cornell University College of Veterinary Medicine. Pet Loss Resources and Support(보호자 안내 「Suggestions for coping」·「Ways to memorialize your pet」 절, 게시 연도 표기 없음, 2026년 12월 확인) | https://www.vet.cornell.edu/impact/community-impact/pet-loss-resources-and-support
+date: 2026-12-08
+publish: yes
 ---
 아이를 떠나보낸 뒤 「이제 그만 털어 내」라는 말을 듣고 입을 닫게 된 적 있다. 같은 일을 두고도 가만히 들어 주는 사람 곁에서는 숨이 조금 쉬어지는 날이 있다.
 

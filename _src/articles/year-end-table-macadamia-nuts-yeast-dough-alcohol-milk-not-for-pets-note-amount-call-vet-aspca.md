@@ -11,6 +11,8 @@ faq: 개가 마카다미아를 먹으면 어떻게 되나? | 미국동물학대�
  굽기 전의 빵 반죽이 왜 위험한가? | 같은 안내는 효모 반죽이 부풀면서 소화기관에 가스가 차게 할 수 있고, 위가 부풀어 꼬이면 생명을 위협하는 응급 상황이 될 수 있다고 설명한다. 효모가 위 안에서 알코올도 만든다고 한다.
  먹은 것 같으면 무엇부터 하나? | 이 안내는 이런 음식을 먹은 것이 의심되면 먹은 양을 적어 두고 수의사에게 연락하라고 한다.
 sources: American Society for the Prevention of Cruelty to Animals(ASPCA) Animal Poison Control Center. People Foods to Avoid Feeding Your Pets(보호자 안내, 게시 연도 표기 없음, 2026년 12월 확인) | https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets
+date: 2026-12-08
+publish: yes
 ---
 연말 모임 상에는 견과류 접시와 술잔이 낮은 탁자에 놓이고, 부엌에는 부풀기를 기다리는 빵 반죽이 있는 집이 많다. 사람이 잠깐 자리를 비운 사이 개가 접시에 코를 대고 있는 장면을 본 적 있다.
 

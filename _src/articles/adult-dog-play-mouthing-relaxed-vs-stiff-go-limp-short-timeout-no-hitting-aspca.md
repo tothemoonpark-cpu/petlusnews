@@ -11,6 +11,8 @@ faq: 다 자란 개가 놀다가 무는 것은 공격성인가? | 미국동물�
  장난으로 무는 것과 어떻게 구분하나? | 같은 안내는 놀고 있는 개는 대개 몸과 얼굴이 풀려 있고, 공격적인 개는 대개 몸이 굳어 보이며 입술을 당겨 이빨을 드러낼 수 있다고 설명한다.
  물렸을 때 손을 빼면 안 되나? | 이 안내는 손이나 발을 홱 빼는 움직임이 개에게 놀이처럼 보여 더 달려들게 할 수 있다고 하며, 힘을 빼고 늘어뜨리는 편이 훨씬 효과적이라고 한다.
 sources: American Society for the Prevention of Cruelty to Animals(ASPCA). Mouthing, Nipping and Play Biting in Adult Dogs(보호자 안내, 게시 연도 표기 없음, 2026년 12월 확인) | https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/mouthing-nipping-and-play-biting-adult-dogs
+date: 2026-12-08
+publish: yes
 ---
 강아지 때는 귀엽던 입질이, 다 자란 뒤에는 손등에 자국을 남기는 집이 많다. 놀자고 하는 행동인 줄 알면서도 아파서 손을 홱 빼게 된다.
 

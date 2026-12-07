@@ -11,6 +11,8 @@ faq: 병원비를 아끼려면 검진을 줄여도 되나? | 미국동물학대�
  접종은 다 맞혀야 하나? | 같은 안내는 어떤 접종은 선택이고 어떤 접종은 심각한 병을 막는 데 꼭 필요하다고 한다. 지역 법이 요구하거나 보호에 꼭 필요한 접종은 거르지 말되, 우리 아이에게 맞는 접종 계획을 수의사와 이야기하라고 한다.
  집에서 할 수 있는 일은 무엇인가? | 이 안내는 이 닦기, 발톱 깎기와 빗질, 먹이를 너무 많이 주지 않기를 든다. 사람용 치약은 쓰지 말라고 한다.
 sources: American Society for the Prevention of Cruelty to Animals(ASPCA). Cutting Pet Care Costs(보호자 안내, 2021년 갱신 표기, 2026년 11월 확인) | https://www.aspca.org/pet-care/general-pet-care/cutting-pet-care-costs
+date: 2026-12-08
+publish: yes
 ---
 아이가 멀쩡해 보이는 해에는 검진 예약을 미루고, 그 돈으로 간식이나 사 주자고 생각한 적 있다. 아끼려던 돈이 나중에 더 크게 나갈 수 있다.
 

@@ -11,6 +11,8 @@ faq: 개 발바닥은 무엇을 살피나? | 미국동물학대방지협회 안�
  갈라진 발바닥에 핸드크림을 발라도 되나? | 같은 안내는 사람용 손 보습제를 피하라고 한다. 발바닥을 무르게 해 다치기 쉽게 할 수 있어서다. 수의사에게 좋은 발바닥 보습제를 묻고 적힌 대로 쓰라고 한다.
  발을 베었으면 어떻게 하나? | 이 안내는 개가 유리나 다른 것을 밟아 베이는 일이 드물지 않다고 하고, 깊게 벤 상처는 수의사에게 치료받으라고 한다.
 sources: American Society for the Prevention of Cruelty to Animals(ASPCA). Dog Grooming Tips(보호자 안내, 게시 연도 표기 없음, 2026년 11월 확인) | https://www.aspca.org/pet-care/dog-care/dog-grooming-tips
+date: 2026-12-09
+publish: yes
 ---
 산책에서 돌아온 개가 한쪽 발을 자꾸 핥아 들여다봤더니, 발가락 사이에 작은 돌이 끼어 있던 적 있다. 개는 발이 불편하다고 말하지 못하고 핥을 뿐이다.
 

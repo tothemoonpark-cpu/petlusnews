@@ -11,6 +11,8 @@ faq: 떠난 아이를 꼭 특별한 방식으로 기려야 하나? | 미국 코�
  집에서 할 수 있는 방법은 무엇인가? | 같은 안내는 아이와의 기억 적기, 사진첩 만들기, 아이에게 편지 쓰기, 이름표를 지갑이나 열쇠고리처럼 가까운 곳에 두기, 그림이나 음악 만들기를 든다.
  밖에서 할 수 있는 방법도 있나? | 이 안내는 아이를 기억하며 의미 있는 곳에 기부하기, 보호소나 구조 단체에서 봉사하기, 아이가 좋아하던 마당에 꽃이나 나무 심기를 소개한다.
 sources: Cornell University College of Veterinary Medicine. Pet Loss Resources and Support(보호자 안내 「Ways to memorialize your pet」 절, 게시 연도 표기 없음, 2026년 12월 확인) | https://www.vet.cornell.edu/impact/community-impact/pet-loss-resources-and-support
+date: 2026-12-09
+publish: yes
 ---
 아이를 보낸 뒤 산책 줄과 밥그릇을 그대로 둔 채 몇 주를 보내는 집이 많다. 치우자니 마음이 아프고, 두자니 볼 때마다 울컥한다. 그 아이를 어떻게 기억해야 할지 몰라 멈춰 있게 되는 것이다.
 

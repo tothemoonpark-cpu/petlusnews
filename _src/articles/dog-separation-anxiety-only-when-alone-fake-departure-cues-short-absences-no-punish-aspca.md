@@ -11,6 +11,8 @@ faq: 분리불안인지 어떻게 아나? | 미국 ASPCA 안내는 짖기, 실�
  혼내면 나아지지 않나? | 같은 안내는 이런 행동이 말을 안 들어서가 아니라 괴로움에서 나오는 반응이라며, 혼내거나 벌주면 더 불안해지고 문제가 훨씬 나빠질 수 있다고 한다.
  혼자 있는 연습은 어떻게 하나? | 이 안내는 개가 불안해지기 전에 돌아올 만큼 아주 짧은 외출부터 시작해 몇 주에 걸쳐 조금씩 늘리라고 한다. 심한 경우는 행동 전문가의 도움을 받으라고 권한다.
 sources: ASPCA. Separation Anxiety(보호자 안내 「Common Dog Behavior Issues」, 게시 연도 표기 없음, 2026년 12월 확인) | https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/separation-anxiety
+date: 2026-12-10
+publish: yes
 ---
 퇴근해 보니 현관문 아래가 긁혀 있고, 이웃에게서 개가 낮 내내 짖었다는 말을 듣는다. 집에 같이 있을 때는 얌전한 개라 더 당황스럽다.
 

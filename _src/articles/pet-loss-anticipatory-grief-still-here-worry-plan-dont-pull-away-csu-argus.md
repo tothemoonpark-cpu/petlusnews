@@ -11,6 +11,8 @@ faq: 아이가 살아 있는데 벌써 슬픈 것은 이상한가? | 미국 콜�
  자꾸 그날을 떠올리며 걱정하게 된다면? | 같은 안내는 죽음을 앞두고 그 순간과 그 뒤를 머릿속으로 미리 그려 보는 일이 흔하며, 알맞게 쓰이면 마음을 추스르는 데 중요한 역할을 한다고 설명한다.
  무엇을 조심해야 하나? | 이 안내는 걱정에 너무 오래 머물면 아직 곁에 있는 아이에게서 마음을 너무 일찍 거두게 될 수 있다고 한다.
 sources: Colorado State University, Argus Institute(James L. Voss Veterinary Teaching Hospital). Anticipatory grief(보호자 안내 PDF, Hospice of Larimer County 자료를 고쳐 씀, 2026년 12월 확인) | https://vetmedbiosci.colostate.edu/argus/wp-content/uploads/sites/30/2021/01/argus-anticipatory-grief.pdf
+date: 2026-12-10
+publish: yes
 ---
 병원에서 아이가 오래 살기 어렵다는 이야기를 듣고 돌아온 날, 아이는 평소처럼 밥을 먹고 곁에 눕는다. 그런데 보호자는 그 모습을 보면서 벌써 눈물이 난다.
 

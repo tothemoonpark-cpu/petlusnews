@@ -11,6 +11,8 @@ faq: 건사료는 어떻게 보관하나? | 미국 코넬대 수의과대학 안
  캔은 뜯은 뒤 어떻게 하나? | 같은 안내는 뜯고 남은 캔 사료는 냉장 보관하라고 한다.
  라벨에서 무엇을 보나? | 이 안내는 영양 표시에 어느 생애 단계에 맞춰 완전하고 균형 잡힌 사료인지 적혀 있는지 보고, 성분표 앞쪽에 고기나 해산물이 있는지 확인하라고 권한다.
 sources: Cornell University College of Veterinary Medicine, Cornell Feline Health Center. Feeding Your Cat(보호자 안내, 2026-04-30 갱신, 2026년 12월 확인) | https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feeding-your-cat
+date: 2026-12-10
+publish: yes
 ---
 싸게 사려고 고른 큰 봉지 건사료가 몇 달째 현관 옆에 입을 벌린 채 놓여 있다. 고양이가 요즘 밥을 남기는 것 같은데, 까닭을 모르겠다.
 

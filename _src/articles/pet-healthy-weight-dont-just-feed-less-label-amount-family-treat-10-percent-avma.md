@@ -11,6 +11,8 @@ faq: 살을 빼려면 사료를 그냥 줄이면 되나? | AVMA 안내는 평소
  사료 포장에 적힌 권장량을 따르면 되나? | 이 안내는 포장의 권장 급여량이 우리 반려동물에게 가장 알맞은 양이 아닐 수 있다고 한다.
  간식은 얼마나 줘도 되나? | AVMA는 간식을 하루 열량 필요량의 10% 미만으로 제한하고, 그만큼 평소 사료를 줄이라고 안내한다.
 sources: American Veterinary Medical Association(AVMA). Your pet's healthy weight(보호자 안내, 2026년 12월 확인) | https://www.avma.org/resources-tools/pet-owners/petcare/your-pets-healthy-weight
+date: 2026-12-11
+publish: yes
 ---
 식탁 옆에서 간절한 눈으로 바라보는 반려동물에게 간식 하나를 건네고 나면, 이게 몇 번째인지 헷갈리는 날이 있다. 살이 오른 것 같아 사료를 줄여 볼까 싶지만 얼마나 줄여야 하는지는 막막하다.
 

@@ -11,6 +11,8 @@ faq: 건강해 보이던 반려동물이 갑자기 죽는 흔한 원인은? | �
  이웃이 독을 놓았을 가능성이 큰가? | 기사에 나온 병리학자는 그런 생각이 틀렸다고 설명했고, 악의적 중독 진단은 한 부검 서비스에서도 극히 드물다고 했다.
  부검을 하면 원인을 꼭 알 수 있나? | 아니다. 한 연구에서는 5~8%가 원인 미확정이었고, 수의사도 항상 답을 얻지는 못한다고 말한다.
 sources: American Veterinary Medical Association(AVMA). When death comes suddenly to a pet(AVMA News, 2022년 3월 4일) | https://www.avma.org/news/when-death-comes-suddenly-pet
+date: 2026-12-11
+publish: yes
 ---
 집에 돌아와 보니 건강해 보이던 반려동물이 숨을 거둔 채 누워 있다. 아픈 기색이 없었기에 보호자는 어제와 오늘 아침을 몇 번이고 되짚게 된다.
 

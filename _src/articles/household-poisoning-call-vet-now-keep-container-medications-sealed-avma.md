@@ -11,6 +11,8 @@ faq: 반려동물이 중독된 것 같으면 어떻게 하나? | 미국수의사
  전화할 때 무엇을 알려야 하나? | 이 안내는 반려동물의 품종, 나이, 몸무게와 보이는 이상 증상을 알려 줄 수 있게 준비하라고 한다.
  먹은 것의 용기는 버려도 되나? | 아니다. 이 안내는 제품 용기나 식물 조각을 곁에 두어야 원인을 알아내 알맞은 치료를 안내받을 수 있다고 한다.
 sources: American Veterinary Medical Association(AVMA). Household hazards(보호자 안내, 게시 연도 표기 없음, 2026년 12월 확인) | https://www.avma.org/resources-tools/pet-owners/petcare/household-hazards
+date: 2026-12-11
+publish: yes
 ---
 반려동물이 식탁 밑에서 뭔가를 주워 먹었거나 약통 주변을 서성이는 것을 본 적 있다. 별 증상이 없으면 일단 지켜보자고 생각하는 집이 많다.
 

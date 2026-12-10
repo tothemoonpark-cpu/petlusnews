@@ -11,6 +11,8 @@ faq: 고양이가 화장실에서 힘을 주면 변비인가? | 미국수의사�
  소변이 막힌 고양이는 얼마나 급한가? | 이 안내는 요도 폐쇄를 응급으로 보고, 치료하지 않으면 대개 24~48시간도 지나지 않아 목숨을 잃을 수 있다고 적었다.
  집에서 할 수 있는 예방은 무엇인가? | 이 안내는 깨끗한 물, 고양이 수보다 하나 많은 화장실, 날마다 놀이 시간, 적정 체중, 예측할 수 있는 환경을 꼽았다.
 sources: American Veterinary Medical Association(AVMA). Feline lower urinary tract disease (FLUTD)(보호자 안내, 게시 연도 표기 없음, 2026년 12월 확인) | https://www.avma.org/resources-tools/pet-owners/petcare/feline-lower-urinary-tract-disease
+date: 2026-12-11
+publish: yes
 ---
 고양이가 화장실에 들어가 한참 쭈그리고 앉았다가 나온 모습을 본 적 있다. 변이 안 나오나 싶어 하루쯤 지켜보는 집이 많다.
 

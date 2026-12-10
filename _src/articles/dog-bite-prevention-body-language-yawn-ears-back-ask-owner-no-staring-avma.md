@@ -11,6 +11,8 @@ faq: 어떤 개가 무나? | 미국수의사회 안내는 크기나 품종으로
  개는 물기 전에 어떤 신호를 보내나? | 이 안내는 하품하기, 귀를 뒤로 젖히기, 발 들기 같은 불안한 몸짓이 먼저 나오고, 꼬리를 배 밑으로 말기나 몸을 굳히고 노려보기는 겁먹었거나 위협을 느낀다는 신호일 수 있다고 한다.
  낯선 개를 만나면 어떻게 하나? | 이 안내는 주인에게 먼저 허락을 구하고, 천천히 차분하게 다가가며, 눈을 똑바로 마주치거나 정면으로 다가가지 말라고 한다.
 sources: American Veterinary Medical Association(AVMA). Preventing dog bites(보호자 안내, 2026년 12월 확인) | https://www.avma.org/resources-tools/pet-owners/dog-bite-prevention
+date: 2026-12-11
+publish: yes
 ---
 반려견이 산책길에서 낯선 개를 만나 몸이 굳거나, 아이가 신나서 개에게 달려가는 모습을 본 적 있다. 꼬리를 흔드니 괜찮겠지 하고 지켜보는 집이 많다.
 

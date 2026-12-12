@@ -11,6 +11,8 @@ faq: 개 당뇨병은 어떤 모습으로 시작하나? | ASPCA 안내는 식욕
  개 당뇨병은 치료할 수 있나? | 안내는 당뇨병을 관리할 수 있는 병이라고 하며, 많은 당뇨 개가 건강하게 지낼 수 있다고 한다. 대부분의 개는 인슐린 주사가 필요하고, 수의사가 집에서 주사하는 법을 알려 준다고 한다.
  당뇨병을 예방할 수 있나? | 안내는 알맞은 식단과 규칙적인 운동이 도움이 되며 비만이 인슐린 저항성에 영향을 준다고 설명한다. 다만 어린 개에게 생기는 한 형태는 유전이라고 한다.
 sources: American Society for the Prevention of Cruelty to Animals(ASPCA). Common Dog Diseases - Diabetes(보호자 안내, 2026년 12월 확인) | https://www.aspca.org/pet-care/dog-care/common-dog-diseases
+date: 2026-12-12
+publish: yes
 ---
 요즘 우리 개의 물그릇이 자꾸 비고, 산책 때 소변을 보는 횟수도 늘었다. 나이 탓이려니 하고 넘기기 쉬운 변화다. 이 글은 개만 다룬다.
 

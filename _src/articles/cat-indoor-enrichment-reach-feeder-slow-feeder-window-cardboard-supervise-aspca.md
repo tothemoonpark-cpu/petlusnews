@@ -11,6 +11,8 @@ faq: 고양이에게 환경 풍부화가 왜 필요한가? | ASPCA 안내는 고
  집에 있는 물건으로 만들어도 되나? | 안내는 휴지심, 신발 상자, 골판지 상자 등으로 먹이 도구와 집, 터널, 미로를 만드는 방법을 소개한다. 직접 만든 물건이 있을 때는 늘 가까이서 지켜봐야 하고, 삼키려 하면 입에서 바로 꺼내라고 한다.
  먹이를 도구에 넣어 주는 이유가 뭔가? | 안내는 식사를 재미있고 도전적이며 상호작용이 있게 만드는 것이 고양이의 타고난 본능과 호기심을 채워 주는 방법이라고 설명한다.
 sources: American Society for the Prevention of Cruelty to Animals(ASPCA). Feline DIY Enrichment(보호자 안내, 2026년 12월 확인) | https://www.aspca.org/pet-care/cat-care/feline-diy-enrichment
+date: 2026-12-12
+publish: yes
 ---
 창가에 앉아 한참 밖을 보다가, 갑자기 집 안을 한 바퀴 뛰는 고양이가 있다. 하루 종일 집 안에서 지내는 고양이에게 오늘은 어떤 즐거움이 있었을까 싶은 날이 있다. 이 글은 고양이만 다룬다.
 

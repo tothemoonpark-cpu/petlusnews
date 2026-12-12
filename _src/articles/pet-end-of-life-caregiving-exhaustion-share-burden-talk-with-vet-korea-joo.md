@@ -12,6 +12,8 @@ faq: 아픈 아이를 돌보다 지치는 것은 나쁜 마음인가? | 한국 �
  수의사에게 무엇을 물어보면 좋은가? | 보호자들은 솔직하고 따뜻하며 분명한 설명을 가장 고마워했다. 「남은 시간이 얼마나 되는지, 집에서 어떻게 보내면 좋은지, 선생님이라면 어떻게 하실지」를 물을 수 있다.
 sources: Joo S, Chun MS. Moving through pets' end of life: South Korean pet owners' experiences and implications for veterinary practices. BMC Veterinary Research 2026;22 | https://pmc.ncbi.nlm.nih.gov/articles/PMC13237898
  doi:10.1186/s12917-026-05486-9 | https://doi.org/10.1186/s12917-026-05486-9
+date: 2026-12-12
+publish: yes
 ---
 약 시간을 맞추려 알람을 켜 두고, 먹지 않으려는 아이 앞에서 밥그릇을 들고 서 있는 날들이 있다. 아이를 돌보는 일이 길어질수록 몸도 마음도 지친다. 이 글은 개와 고양이를 마지막까지 돌본 보호자의 이야기를 다룬다.
 

@@ -12,6 +12,8 @@ faq: 곡물 없는 사료는 알레르기에 도움이 되나? | 이 종설은 �
  그래서 어떤 사료를 골라야 하나? | 종설의 결론은 곡물 유무보다 영양 균형이 맞고 반려동물의 몸에 알맞은지를 먼저 보라는 것이다. 곡물 없는 사료가 필요한 경우는 확인된 알레르기 등 개별 사정에 따라 정해야 한다.
 sources: Zhang J, Ji Y, Yang Y, Wu Z. Grain-Free Diets for Dogs and Cats: An Updated Review Focusing on Nutritional Effects and Health Considerations. Animals(Basel) 2025;15(14):2020 | https://pmc.ncbi.nlm.nih.gov/articles/PMC12291746
  doi:10.3390/ani15142020 | https://doi.org/10.3390/ani15142020
+date: 2026-12-12
+publish: yes
 ---
 사료 포장지의 「곡물 없음(그레인프리)」이라는 글자가 괜히 좋아 보여서 집어 든 적이 있는 보호자가 많다. 반대로 어디선가 곡물 없는 사료가 심장에 안 좋다는 말을 듣고 걱정하는 보호자도 있다.
 

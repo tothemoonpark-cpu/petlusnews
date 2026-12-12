@@ -11,6 +11,8 @@ faq: 반려동물의 마지막을 지키는 일이 도움이 되기도 하나? |
  수의사에게 마지막 시간에 마음의 도움을 구해도 되나? | 수의사들은 의학적 치료뿐 아니라 보호자의 정서적 지지도 자신들의 역할로 보고 있었다. 마지막이 가까워지면 궁금한 것과 걱정되는 마음을 수의사에게 이야기해 볼 수 있다.
  아이에게 반려동물의 죽음을 어떻게 알려야 하나? | 수의사들은 반려동물의 죽음을 곁에서 겪는 경험이 어른과 아이 모두에게 죽음을 돌아보는 기회가 될 수 있다고 말했다. 구체적인 방법은 이 면담만으로 정할 수 없고, 아이의 나이와 상황에 맞게 정해야 한다.
 sources: Beyond the taboo: a thanatosociological investigation of companion animal loss based on an interview study with small animal veterinarians. PMID 41696003 | https://pubmed.ncbi.nlm.nih.gov/41696003/
+date: 2026-12-13
+publish: yes
 ---
 반려동물의 마지막이 다가올 때, 무슨 말을 해야 할지 몰라 입을 다무는 가족이 많다.
 죽음 이야기를 꺼내는 것 자체가 무서워서 피하게 되기도 한다.

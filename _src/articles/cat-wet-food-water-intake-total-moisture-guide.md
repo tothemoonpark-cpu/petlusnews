@@ -11,6 +11,8 @@ faq: 습식 사료를 먹으면 고양이가 물을 덜 마셔도 괜찮나? | �
  고양이는 언제 물을 더 마시나? | 식단에 상관없이 밥을 먹은 뒤에 물을 더 마시는 경향이 있었다. 식사 뒤 물그릇 앞에 가는 것은 자연스러운 모습일 수 있다.
  사료를 바꾸면 물 마시는 양이 달라지나? | 식단을 바꾼 뒤 약 24시간 동안은 물 마시는 양이 일시적으로 늘었다. 사료를 바꿀 때는 평소와 다르게 보여도 하루 정도는 지켜보는 것이 좋다.
 sources: Water intake and consumption behavior of colony and privately-owned healthy domestic cats fed 100% dry, 50% dry and 50% wet, and 100% wet diets: a comparison of research and home environments. PMID 42390131 | https://pubmed.ncbi.nlm.nih.gov/42390131/
+date: 2026-12-13
+publish: yes
 ---
 습식 사료로 바꿨더니 물그릇의 물이 거의 줄지 않는 집이 있다.
 예전에는 마른 사료를 먹고 물을 잘 마시던 고양이라서, 보호자는 덜컥 걱정이 된다.

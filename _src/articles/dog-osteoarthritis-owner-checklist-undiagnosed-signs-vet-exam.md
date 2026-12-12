@@ -11,6 +11,8 @@ faq: 강아지가 계단을 싫어하면 나이 탓인가요? | 나이 탓일 �
  보호자가 체크 질문에 답하면 관절염을 알 수 있나요? | 체크 질문은 병원에서 더 살펴볼 개를 가려내는 데 도움이 되는 도구입니다. 진단은 수의사가 직접 살펴보고 내립니다.
  관절염이 확인되면 움직임이 나아질 수 있나요? | 한 연구에서 관절염이 확인돼 통증 치료를 받은 개들은 통증 점수와 움직임 점수가 나아졌습니다. 다만 치료 전후만 비교한 것이라 치료 덕분이라고 단정할 수는 없습니다. 이 내용은 개 기준입니다.
 sources: Identification of canine osteoarthritis using an owner-reported questionnaire and treatment monitoring using functional mobility tests. PMID 35385129 | https://pubmed.ncbi.nlm.nih.gov/35385129/
+date: 2026-12-13
+publish: yes
 ---
 산책을 나가면 강아지가 자꾸 뒤에서 느릿느릿 따라온다.
 예전엔 신나게 올라가던 계단 앞에서 멈칫하고 서 버리기도 한다.

@@ -11,6 +11,8 @@ faq: 집 안에서 놀아 주면 고양이가 새나 쥐를 덜 잡아 올까? |
  먹이를 바꾸면 사냥이 줄어드나? | 고기 단백질이 많고 곡물이 들지 않은 먹이를 준 집에서 가져온 동물 수가 36% 줄었다는 결과가 있다. 먹이를 바꾸기 전에는 우리 아이에게 맞는지 수의사와 상의하는 것이 좋다.
  목걸이 방울을 달면 효과가 있나? | 같은 시험에서 방울은 뚜렷한 효과가 없었다. 새 보호용 목걸이 덮개는 새에서만 줄었고 포유류에는 뚜렷한 효과가 없었다.
 sources: Provision of High Meat Content Food and Object Play Reduce Predation of Wild Animals by Domestic Cats Felis catus. PMID 33577746 | https://pubmed.ncbi.nlm.nih.gov/33577746/
+date: 2026-12-13
+publish: yes
 ---
 아침에 현관문을 열었더니 죽은 새가 놓여 있던 적 있다.
 고양이가 쥐를 물고 자랑스럽게 들어온 집도 있다.

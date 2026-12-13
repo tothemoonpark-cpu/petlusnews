@@ -11,6 +11,8 @@ faq: 강아지가 물을 잘 안 마시면 물에 뭘 타 주면 되나? | 건�
  효모 물을 주면 맹물은 마시지 않게 되나? | 효모 물이 있는 동안 맹물 섭취는 줄었고, 효모 물이 맹물 일부를 대신한 것으로 보인다. 이 실험에서도 맹물은 계속 함께 놓아 두었다.
  효모 물을 마시면 소변이 묽어지거나 진해지나? | 아침 첫 소변의 진하기는 효모 물을 준 기간과 맹물만 준 기간 사이에 차이가 없었다. 몸에 병이 있는 개나 평소 아주 적게 마시는 개는 따로 확인해야 한다.
 sources: Effects of yeast-supplemented water on fluid intake, water palatability, and urine concentration in privately owned healthy adult dogs. PMID 43138577 | https://pubmed.ncbi.nlm.nih.gov/43138577/
+date: 2026-12-14
+publish: yes
 ---
 물그릇을 아침에 채워 두었는데 저녁까지 거의 그대로일 때가 있다.
 우리 아이가 물을 충분히 마시고 있는지 걱정되는 보호자가 많다.

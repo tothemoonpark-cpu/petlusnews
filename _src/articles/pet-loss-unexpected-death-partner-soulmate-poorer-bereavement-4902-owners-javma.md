@@ -11,6 +11,8 @@ faq: 갑작스럽게 떠난 반려동물을 보낸 슬픔이 더 크게 느껴�
  임종을 지키지 못하면 슬픔이 더 깊어지나? | 이 연구에서는 임종을 곁에서 지켰는지가 어떤 결과와도 관련이 없었다. 그 자리에 없었다는 이유로 스스로를 탓하지 않아도 된다.
  반려동물을 파트너나 소울메이트로 여기면 더 힘든가? | 반려동물을 가장 친한 친구라고 한 보호자보다 파트너나 소울메이트라고 한 보호자에서 다섯 가지 영역 모두 결과가 더 나빴다. 관계가 깊었기에 이별이 더 크게 느껴지는 것으로 읽을 수 있다.
 sources: Poorer bereavement outcomes among companion animal owners are associated with unexpected death or describing the pet as a partner or soulmate. J Am Vet Med Assoc 2026. PMID 42933129 | https://pubmed.ncbi.nlm.nih.gov/42933129/
+date: 2026-12-14
+publish: yes
 ---
 갑자기 떠난 아이를 보내고 나서, 시간이 지나도 마음이 쉽게 정리되지 않는 보호자가 있다.
 아이를 가족 이상의 존재로 여겼기에 이별이 유난히 크게 느껴진다고 말하는 보호자도 있다.

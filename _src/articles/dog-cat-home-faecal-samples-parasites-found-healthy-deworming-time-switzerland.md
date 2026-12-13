@@ -11,6 +11,8 @@ faq: 건강해 보이는 강아지와 고양이도 변에서 기생충이 나오
  최근에 구충을 했으면 기생충이 안 나오나? | 이 연구에서 개는 마지막 구충 시기와 기생충이 나온 것 사이에 통계적으로 뚜렷한 관련이 없었다. 석 달 안에 구충한 개에서도 사람에게 옮을 수 있는 기생충이 나왔다. 다만 구충이 효과가 없다는 뜻은 아니라고 연구진이 밝혔다.
  그럼 구충을 안 해도 되나? | 그렇게 읽으면 안 된다. 이 연구는 구충 효과를 따진 것이 아니고, 한 번 본 단면 자료다. 우리 집 아이의 구충 주기와 변 검사는 수의사와 정하는 것이 안전하다.
 sources: Parasite detection and owner-reported time since last deworming in clinically unremarkable dogs (Companion Animal Health and Genetics 2026). PMID 43120631 | https://pubmed.ncbi.nlm.nih.gov/43120631/
+date: 2026-12-14
+publish: yes
 ---
 아이가 잘 먹고 잘 놀고 변도 평소와 같아 보인다.
 그래도 변 속에 기생충이 있을 수 있을까 궁금한 보호자가 있다.

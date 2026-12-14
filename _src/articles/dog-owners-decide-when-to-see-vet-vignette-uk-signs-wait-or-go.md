@@ -11,6 +11,8 @@ faq: 강아지가 평소와 다르면 바로 병원에 가야 하나? | 상황�
  인터넷에서 찾은 정보로 병원에 갈지 정해도 되나? | 참고는 할 수 있지만 진단을 대신하지는 못한다. 영국 개 보호자의 가상 사례 답변에서 인터넷 검색을 쓴 보호자가 병명을 더 정확히 짚은 경향이 있었다. 다만 개 기준이고 가상 사례이므로, 실제 아이의 상태는 수의사가 직접 확인해야 한다.
  병명을 알 것 같으면 병원에 가는 때를 늦춰도 되나? | 영국 보호자들은 눈에 보이는 증상이 있는 병은 비교적 잘 알아봤지만, 병원에 가야 하는 급한 정도는 낮게 보는 일이 많았다. 병명을 짐작했더라도 평소와 다르면 병원에 문의하는 것이 안전하다.
 sources: To see or not to see the vet: A vignette-based study of decision-making by UK dog owners regarding seeking veterinary care for commonly presenting conditions. PMID 41544060 | https://pubmed.ncbi.nlm.nih.gov/41544060/
+date: 2026-12-15
+publish: yes
 ---
 저녁을 챙겨 줬는데 강아지가 밥그릇 앞에서 고개를 돌린 적 있다. 평소보다 조용히 누워만 있어서 한참 바라본 집도 있다. 병원에 가자니 유난인가 싶고, 기다리자니 마음이 쓰인다.
 

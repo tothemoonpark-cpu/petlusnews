@@ -11,6 +11,8 @@ faq: 고양이가 숨는 것은 나쁜 행동인가? | 낯설거나 불안할 �
  숨을 곳을 만들어 주면 스트레스가 줄어드나? | 네덜란드 보호소에서 새로 온 고양이를 나눠 지켜봤더니, 숨는 상자가 있던 고양이의 스트레스 점수가 더 빨리 내려갔다. 보호소 격리 중인 고양이 기준이라 집 고양이도 똑같다고 단정할 수는 없다.
  숨는 상자가 있으면 체중이 줄지 않나? | 그렇지 않았다. 상자가 있든 없든 거의 모든 고양이의 체중이 줄었고, 줄어드는 정도에도 차이가 없었다. 상자를 놓았더라도 체중은 따로 살펴야 한다.
 sources: The effect of a hiding box on stress levels and body weight in Dutch shelter cats; a randomized controlled trial. PMID 31609987 | https://pubmed.ncbi.nlm.nih.gov/31609987/
+date: 2026-12-15
+publish: yes
 ---
 초인종이 울리자 고양이가 쏜살같이 침대 밑으로 사라진 적 있다. 손님이 돌아간 뒤에도 한참 나오지 않아 마음이 쓰이는 집이 있다.
 

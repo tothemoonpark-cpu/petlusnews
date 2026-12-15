@@ -11,6 +11,8 @@ faq: 강아지 살을 빼려면 사료부터 바꿔야 하나요? | 사료 종�
  집에서 만든 음식을 먹이면 더 잘 빠지나요? | 체중이 줄어든 정도는 집단 사이에 비슷했다. 집에서 만든 음식을 먹인 집단에서 중성지방 수치가 낮았지만, 그 음식 때문이라고 단정할 수는 없다. 이 내용은 개 기준이다.
  살이 빠지면 바로 더 활발해지나요? | 먹이는 방식에 따라 보호자가 적은 행동에는 조금씩 차이가 있었지만, 약 104일 동안 4.5% 줄어든 정도로는 기능이나 행동이 뚜렷하게 나아지기에 충분하지 않았다. 체중이 더 줄어드는 과정을 수의사와 함께 지켜보는 것이 좋다.
 sources: Effects of caloric restriction and different diet types on weight loss, metabolic profile and behavior of overweight and obese dogs. PMID 42628713 | https://pubmed.ncbi.nlm.nih.gov/42628713/
+date: 2026-12-16
+publish: yes
 ---
 간식을 줄이고 밥도 줄였는데 강아지 몸은 그대로인 것 같다.
 사료를 바꿔야 하나, 집에서 만들어 먹여야 하나 고민하는 집이 많다.

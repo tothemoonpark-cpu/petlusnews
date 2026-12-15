@@ -11,6 +11,8 @@ faq: 마당에서 지내는 강아지는 운동을 알아서 다 하나? | 북�
  강아지 밥은 눈으로 보고 줘도 되나? | 북아일랜드 도시 보호자는 수의사 조언이나 사료 포장 안내를 주로 따랐고, 농장 보호자 대부분은 강아지 상태를 눈으로 보고 준다고 답했다. 어느 쪽이 낫다고 말할 수는 없다. 눈대중이 걱정되면 한 끼 분량을 재 보고 적정 체중과 밥 양을 수의사에게 물어본다.
  도시 강아지와 농장 강아지는 건강 상태도 다른가? | 이 결과는 돌봄 방식과 보호자의 생각을 비교한 것이며 건강 상태를 비교한 것이 아니다. 농장에서 지내는 개의 건강관리와 복지는 더 알아봐야 한다고 정리돼 있다.
 sources: Association Between Household Location (Urban versus Rural) and Fundamental Care Provided to Domestic Dogs (Canis Familiaris) in Northern Ireland. PMID 38625531 | https://pubmed.ncbi.nlm.nih.gov/38625531/
+date: 2026-12-16
+publish: yes
 ---
 밥때가 되면 그릇에 사료를 눈대중으로 붓는 집이 많다. 마당에 풀어 두면 알아서 뛰어놀겠거니 하는 집도 있고, 바쁜 하루 사이에 짧은 산책으로 마무리하는 집도 있다.
 

@@ -11,6 +11,8 @@ faq: 고양이가 살쪘는지 눈으로 알 수 있나? | 눈대중과 체형 �
  건식 사료를 먹이면 살이 찌나? | 건식을 먹는 고양이에서 과체중이 함께 나타나는 경향이 있었지만, 건식이 원인이라고 말할 수는 없다. 먹는 양, 간식, 활동량도 함께 살펴야 한다.
  습식 사료를 먹이면 마르나? | 습식을 먹는 고양이에서 저체중이 함께 나타나는 경향이 있었지만, 계산 방식을 바꾸면 덜 뚜렷했다. 습식 때문에 마른다고 볼 수 없다. 체중이 줄어 걱정되면 병원에서 확인한다.
 sources: Diet Formats, Feeding Practices, and Environmental Factors Associated with Overweight, Underweight, and Ideal Body Condition in Household Cats. PMID 43027139 | https://pubmed.ncbi.nlm.nih.gov/43027139/
+date: 2026-12-17
+publish: yes
 ---
 고양이 밥그릇은 깨끗이 비었는데 요즘 살이 오른 건지 빠진 건지 헷갈리는 날이 있다.
 눈으로 보면 괜찮은데 병원에서는 체중을 조금 줄이자고 하는 집도 있다.

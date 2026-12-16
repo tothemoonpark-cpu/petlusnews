@@ -11,6 +11,8 @@ faq: 고양이도 던진 물건을 물어 오나? | 물어 오는 고양이가 �
  우리 고양이가 물어 오지 않으면 문제인가? | 문제라고 볼 근거는 없다. 암컷이거나 나이가 많거나 함께 사는 개가 있거나 건강 문제가 있으면 덜 물어 오는 경향이 있었다. 다만 잘 하던 아이가 갑자기 하지 않으면 몸 상태를 병원에서 확인하는 것이 안전하다.
  물어 오기를 잘하는 품종이 따로 있나? | 극동 지역에서 유래한 고양이 품종(버미즈, 샴, 통키니즈 등)에서 더 두드러졌다. 품종이 원인이라고 말할 수는 없고, 같은 품종이라도 아이마다 다르다.
 sources: Making fetch happen: Prevalence and characteristics of fetching behavior in owned domestic cats (Felis catus) and dogs (Canis familiaris). PMID 39231097 | https://pubmed.ncbi.nlm.nih.gov/39231097/
+date: 2026-12-17
+publish: yes
 ---
 던져 준 장난감 쥐를 고양이가 입에 물고 돌아와 발치에 툭 내려놓는다.
 「우리 아이만 이러나」 싶어 웃음이 나는 집이 있다.

@@ -11,6 +11,8 @@ faq: 관절염 강아지의 활동량을 센서로 재면 무엇이 좋은가? |
  센서가 없으면 활동량을 알 수 없나? | 센서만 방법은 아니다. 하루 산책 길이, 잘 논 시간, 누워 있던 시간을 짧게 메모하고 걷는 모습을 영상으로 남겨도 진료에 도움이 된다. 이 방법은 일반 상식이며 센서 기록과 같다고 할 수는 없다.
  활동이 줄었으면 관절염이 심해진 건가? | 그렇게 말할 수 없다. 관절염이 심해진 때도 있지만 가려움이나 위장 문제처럼 관절 밖의 이유로 활동이 달라질 수도 있다. 원인은 병원에서 확인한다.
 sources: Continuous Activity Monitoring Using a Wearable Sensor in Dogs with Osteoarthritis: An Exploratory Case Series. PMID 41007885 | https://pubmed.ncbi.nlm.nih.gov/41007885/
+date: 2026-12-17
+publish: yes
 ---
 산책을 다녀온 강아지가 소파 앞에서 한참 망설인다.
 어제는 잘 뛰어다녔는데 오늘은 하루 종일 누워만 있다.

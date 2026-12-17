@@ -11,6 +11,8 @@ faq: 반려동물을 잃고 너무 힘든 것은 이상한 일인가? | 이상�
  주변에서 이해해 주지 않으면 슬픔이 더 커지나? | 감정을 드러내지 못하고 눌러 둔 사람은 더 힘들어했다. 다만 이는 함께 나타난 경향이며 원인과 결과를 가른 것은 아니다.
  안락사를 선택했다면 슬픔이 더 깊어지나? | 안락사 같은 상황 요인은 처음에는 슬픔과 이어지는 것으로 보였다. 그러나 애착과 주변의 제약을 함께 살피자 그 영향은 줄었다. 튀르키예 성인의 답이라 모든 경우에 그대로 적용되지는 않는다.
 sources: Bound by society: An exploratory study of pet attachment and social constraints in pet bereavement among a Turkish sample. PMID 41416840 | https://pubmed.ncbi.nlm.nih.gov/41416840/
+date: 2026-12-18
+publish: yes
 ---
 아이가 떠난 뒤 이야기를 꺼내면 「동물인데 너무 슬퍼한다」는 말이 돌아올까 봐 입을 닫은 적이 있다.
 혼자 삼킨 말이 많을수록 마음이 더 무거워지는 집이 있다.

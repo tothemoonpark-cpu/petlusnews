@@ -11,6 +11,8 @@ faq: 강아지 광견병 접종을 안 한 보호자는 왜 안 하나요? | 시
  접종 여부를 잘 모르겠으면 어떻게 하나요? | 접종증명서나 수첩을 먼저 확인하고, 기록이 없으면 다니는 동물병원에 문의한다. 접종이 필요한지는 수의사가 판단한다.
  목줄 없이 다니는 개는 접종을 더 안 하나요? | 시에라리온에서는 자유롭게 돌아다니는 개의 보호자가 접종이 중요하지 않다고 답하는 경우가 더 많았다. 연관일 뿐 원인으로 단정할 수는 없다. 이 내용은 개 기준이다.
 sources: Factors associated with perceived barriers to canine rabies vaccination among owners of unvaccinated dogs in Sierra Leone. PMID 41027228 | https://pubmed.ncbi.nlm.nih.gov/41027228/
+date: 2026-12-18
+publish: yes
 ---
 산책길에서 만난 이웃이 「광견병 주사는 어디서 맞히는 거예요?」 하고 묻는 모습을 떠올려 본다.
 접종은 해야 한다고 생각하면서도 어디에 가야 할지 몰라 계속 미루는 집이 있다.

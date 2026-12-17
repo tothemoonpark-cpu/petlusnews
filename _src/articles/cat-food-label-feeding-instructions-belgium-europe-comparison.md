@@ -11,6 +11,8 @@ faq: 고양이 사료 포장에 적힌 양을 그대로 주면 되나? | 포장 
  포장 급여표가 양을 너무 많이 잡은 것은 아닌가? | 그런 걱정이 있어 벨기에 시판 사료의 표시를 살폈다. 개별 표시의 대부분은 유럽 업계의 평균 권장 열량 범위 안이었다. 다만 모든 사료가 그렇다고 말할 수는 없다.
  그램 표시와 포장 단위 표시 중 무엇을 보면 되나? | 그램으로 적은 안내가 포장을 단위로 쓴 안내보다 권장 기준에 더 가까웠다. 그램 표시가 있으면 저울로 재어 주는 편이 양을 맞추기 쉽다는 것은 일반 상식이다.
 sources: An investigation of feeding instructions on cat food labels in Belgium and comparison with European industry energy intake recommendations. PMID 42219936 | https://pubmed.ncbi.nlm.nih.gov/42219936/
+date: 2026-12-18
+publish: yes
 ---
 사료 포장 뒷면의 급여표를 보고 하루 양을 정하는 집이 많다.
 그러다가 「이대로 주면 살이 찌지 않을까」 하고 마음이 쓰인 적이 있다.

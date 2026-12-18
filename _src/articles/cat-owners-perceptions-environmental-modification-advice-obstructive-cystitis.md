@@ -11,6 +11,8 @@ faq: 소변이 막히는 방광염이면 식사와 물만 신경 쓰면 되나? 
  환경 조언을 받으면 실천하기 어려운가? | 조언을 받은 보호자들은 대부분 따랐고 실천하면서 겪은 어려움도 적다고 답했다. 다만 보호자가 직접 답한 내용이다.
  환경을 바꾸면 방광염이 재발하지 않나? | 이 결과는 어떤 조언이 얼마나 전해지고 얼마나 실천되는지를 다룬 것이다. 재발이 줄어드는지는 알려 주지 않으므로 효과를 단정할 수 없다.
 sources: Cat owners' perceptions of multimodal environmental modification advice for obstructive feline idiopathic cystitis. PMID 41268956 | https://pubmed.ncbi.nlm.nih.gov/41268956/
+date: 2026-12-19
+publish: yes
 ---
 소변이 막혀 병원에 다녀온 고양이의 보호자는 식사와 물 이야기를 가장 많이 듣는다.
 사료를 바꾸고 물그릇을 늘렸는데 「그 밖에 집에서 할 일은 없을까」 하고 궁금한 적이 있다.

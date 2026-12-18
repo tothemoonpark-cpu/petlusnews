@@ -11,6 +11,8 @@ faq: 간식을 줄이기 어려운 것은 보호자 의지가 약해서인가? |
  아이가 비만이라고 생각하면 간식을 줄이기 쉬워지나? | 반대 경향이 나왔다. 아이를 비만이라고 여기는 보호자가 줄이기를 더 어렵게 느꼈다. 실제 체중은 집에서 판단하지 말고 병원에서 확인한다.
  간식은 얼마나 줄이면 되나? | 이 글에서 정할 수 없다. 아이의 나이, 체중, 건강 상태에 따라 다르므로 담당 수의사와 함께 정한다.
 sources: Reporting perceived capability, motivations, and barriers to reducing treat feeding amongst dog and cat caregivers. PMID 38182044 | https://pubmed.ncbi.nlm.nih.gov/38182044/
+date: 2026-12-19
+publish: yes
 ---
 퇴근하고 문을 열면 아이가 간식 서랍 앞에 먼저 앉아 있는 집이 있다.
 산책 뒤에도, 혼자 두고 나갈 때도 간식을 건네다 보니 줄여야 한다는 걸 알면서도 손이 먼저 가는 날이 있다.

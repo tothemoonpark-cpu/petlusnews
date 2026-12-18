@@ -11,6 +11,8 @@ faq: 아이의 죽음 이야기를 꺼내기 어려운 것은 이상한 일인�
  자녀에게 아이의 죽음을 어떻게 알려야 하나? | 수의사들은 아이의 마지막을 곁에서 지키는 경험이 어른과 자녀 모두에게 죽음을 돌아보는 계기가 될 수 있다고 말했다. 구체적인 설명 방법은 이 글에 나오지 않고, 쉬운 말로 사실대로 전하는 것은 일반 상식이다.
  수의사에게 마지막 돌봄 이야기를 해도 되나? | 된다. 수의사는 의료인이면서 죽음에 관해 이야기를 나눌 수 있는 사람으로 여겨진다는 내용이 나왔다. 진료 때 마지막 돌봄의 방향을 물어보면 된다.
 sources: Beyond the taboo: a thanatosociological investigation of companion animal loss based on an interview study with small animal veterinarians. PMID 41696003 | https://pubmed.ncbi.nlm.nih.gov/41696003/
+date: 2026-12-19
+publish: yes
 ---
 아이의 마지막 이야기를 꺼내려다 목이 메어 말을 삼킨 적이 있다.
 가족에게도 말하기 어려워 혼자 마음속으로만 되풀이하는 집이 있다.

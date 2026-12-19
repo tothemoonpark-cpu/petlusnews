@@ -11,6 +11,8 @@ faq: 개를 자녀처럼 여기면 문제 행동이 늘어나나요? | 헝가리
  실내에서만 키우면 복지가 나빠지나요? | 역할에 따라 관리 방식이 달라지지만 그것만으로 복지가 나빠진다고 보지는 않는다는 것이 이 논문의 결론이다. 우리 아이가 불편해 보이는 모습이 있으면 병원에서 상담하는 것이 안전하다.
  개가 하루 종일 흥분하거나 갑자기 사납게 변하면 어떻게 하나요? | 역할 때문이라고 단정하지 말고 동물병원에서 확인한다. 몸이 아파서 행동이 달라지는 경우도 있을 수 있어 수의사가 직접 살펴보는 것이 필요하다.
 sources: The role of dogs is associated with owner management practices and characteristics, but not with perceived canine behaviour problems. PMID 39532970 | https://pubmed.ncbi.nlm.nih.gov/39532970/
+date: 2026-12-20
+publish: yes
 ---
 퇴근하고 문을 열면 현관에서 꼬리를 흔드는 아이를 보며 「너는 우리 집 막내야」 하고 말하는 집이 있다.
 산책 친구, 집 지키는 파수꾼, 마음 기댈 곳처럼 저마다 다른 역할을 맡긴 집도 많다.

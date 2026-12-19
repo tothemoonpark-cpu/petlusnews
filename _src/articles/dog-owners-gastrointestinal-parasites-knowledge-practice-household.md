@@ -11,6 +11,8 @@ faq: 강아지 기생충은 사람에게도 문제가 되나? | 강아지 장내
  변을 매일 치우면 기생충을 막을 수 있나? | 필리핀 세부에서 변을 날마다 치우는 습관과 기생충이 나온 정도는 관련이 있었다. 다만 어느 쪽으로 이어졌는지는 발표된 요약에 적혀 있지 않아 막을 수 있다고 말할 수 없다.
  구충은 얼마 간격으로 하면 되나? | 이 글에서 정할 수 없다. 아이의 나이, 생활환경, 사는 곳에 따라 다르므로 담당 수의사와 정한다.
 sources: General knowledge and practice of household dog owners regarding gastrointestinal parasites in Cebu, Philippines. PMID 37621539 | https://pubmed.ncbi.nlm.nih.gov/37621539/
+date: 2026-12-20
+publish: yes
 ---
 산책 중에 아이가 풀숲 냄새를 오래 맡고 땅을 핥을 때 마음이 쓰인 적이 있다.
 마지막으로 구충을 언제 했는지 기억이 가물가물한 집도 많다.

@@ -11,6 +11,8 @@ faq: 강아지가 말썽을 부리면 혼내야 하나? | 혼내거나 체벌하
  첫 반려견 보호자가 더 어려워하나? | 영국 보호자의 답에서 훈련이 생각보다 어려웠다는 보호자가 3분의 1 가까이였고, 처음 키우는 보호자일수록 그렇게 답하는 경향이 있었다.
  온라인 퍼피 수업이 도움이 되나? | 영국 보호자의 답에서 온라인 강아지 수업에 다닌 것은 체벌 같은 방법을 덜 쓰는 것과 이어진 유일한 요인이었다. 다만 수업이 문제 행동을 줄인다고 밝혀진 것은 아니다.
 sources: Impacts of Puppy Early Life Experiences, Puppy-Purchasing Practices, and Owner Characteristics on Owner-Reported Problem Behaviours in a UK Pandemic Puppies Cohort at 21 Months of Age. PMID 38275796 | https://pubmed.ncbi.nlm.nih.gov/38275796/
+date: 2026-12-20
+publish: yes
 ---
 어린 강아지가 신발을 물어뜯고 혼자 있으면 울고 짖는 날이 이어지면, 순간 소리를 지르게 된 적이 있다.
 훈련이 이렇게 어려운 줄 몰랐다고 느끼는 보호자가 적지 않다.

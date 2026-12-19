@@ -11,6 +11,8 @@ faq: 사료에 집밥을 섞어 먹이면 병이 생기나요? | 섞어 먹이�
  집밥만 먹이면 영양이 부족한가요? | 집밥은 영양 균형이 맞는 경우가 35.2%에 그쳤고, 영양 보충이 빠진 경우가 많았다. 집밥을 먹인다면 수의사와 구성을 점검해 보는 것이 좋다.
  강아지 비만은 흔한 병인가요? | 진단받은 개들 가운데 비만이 가장 많았다. 나이와 품종에 따라 걸리기 쉬운 병도 달라질 수 있어 정기적으로 몸 상태를 확인하는 것이 좋다.
 sources: Feeding practices, purchasing behaviors, and their association with non-communicable diseases in dogs: Insights from Thai pet owners. PMID 41333724 | https://pubmed.ncbi.nlm.nih.gov/41333724/
+date: 2026-12-20
+publish: yes
 ---
 저녁 사료를 그릇에 붓다가 식탁에 남은 닭가슴살이 눈에 들어온 적 있다.
 조금 얹어 주면 잘 먹으니 오늘도 그렇게 한다.

@@ -11,6 +11,8 @@ faq: 강아지와 정이 깊으면 산책을 더 자주 하게 되나? | 일본 
  보호자의 운동량도 달라지나? | 애착이 높은 보호자가 중간 강도 이상의 신체활동을 더 하는 경향이 있었다. 함께 나타난 경향일 뿐이다.
  산책이 귀찮은 날에는 어떻게 하면 좋나? | 현관에 리드줄을 걸어 두고 신발만 신어 본다. 이는 일반 상식에 가까운 요령이다. 아이가 걷기를 힘들어하면 병원에서 확인한다.
 sources: Association of attachment with level of physical activity among dog owners: A cross-sectional study. PMID 39602458 | https://pubmed.ncbi.nlm.nih.gov/39602458/
+date: 2026-12-21
+publish: yes
 ---
 퇴근하고 지친 날에는 아이가 현관 앞에서 기다려도 오늘은 쉬고 싶은 마음이 든 적이 있다.
 그래도 막상 나가면 아이가 신나 하는 모습에 마음이 풀리는 집이 많다.

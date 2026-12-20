@@ -11,6 +11,8 @@ faq: 반려동물 장례를 치를지 망설이는 것은 흔한 일인가? | �
  아이와 가깝다고 느낄수록 장례 서비스를 더 원하게 되나? | 아이에 대한 애착이 장례 서비스를 쓰겠다는 생각과 이어졌고, 아이와 가깝다고 느낄수록 그 이어짐이 더 강했다. 어떤 선택도 슬픔이나 사랑의 크기를 재는 잣대가 아니다.
  장례 업체를 고를 때 무엇을 확인하나? | 절차와 비용, 유골을 어떻게 다루는지, 설명이 충분한지를 물어본다. 국내에서는 동물장묘업으로 등록된 곳인지 확인한다. 이는 일반 상식이며 이 글의 근거에서 나온 내용이 아니다.
 sources: Pet funeral service intentions in urban China: The roles of emotional attachment and perceived closeness in an extended theory of planned behavior. PMID 42019397 | https://pubmed.ncbi.nlm.nih.gov/42019397/
+date: 2026-12-21
+publish: yes
 ---
 아이를 보낸 뒤 장례를 치러야 하나, 가족이 어떻게 생각할까 하고 한참 망설인 적이 있다.
 정해진 답이 없다 보니 마음이 더 무거워지는 집이 있다.

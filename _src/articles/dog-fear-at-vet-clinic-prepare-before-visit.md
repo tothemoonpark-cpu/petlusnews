@@ -11,6 +11,8 @@ faq: 병원에서 떠는 개는 흔한가요? | 보호자 응답에서 진료 �
  견종이나 체중이 겁을 만드나요? | 견종 그룹, 체중, 데려온 경로 등이 겁의 정도와 함께 나타났지만 원인이라고 할 수는 없다. 이 조건들을 합쳐도 일부만 설명됐다.
  집에서 준비하면 겁이 줄어드나요? | 집에서 하는 준비가 겁을 줄인다고 이 자료에서 확인된 것은 아니다. 환경과 사람과의 관계가 더 크게 작용할 수 있다는 해석이 있어 평소 경험을 돌아볼 이유가 된다.
 sources: Investigating risk factors that predict a dog's fear during veterinary consultations. PMID 31329583 | https://pubmed.ncbi.nlm.nih.gov/31329583/
+date: 2026-12-23
+publish: yes
 ---
 병원 문 앞에서 개가 바닥에 엉덩이를 붙이고 버틴 적 있다.
 진료대에 올리면 몸을 떨고, 보호자 뒤로 숨으려 하는 집도 많다.

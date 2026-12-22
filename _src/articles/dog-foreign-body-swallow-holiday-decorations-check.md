@@ -11,6 +11,8 @@ faq: 강아지가 양말이나 장식을 삼키면 집에서 토하게 해야 �
  강아지가 이물질을 삼키는 일이 흔한가요? | 미국 반려견 보호자 응답에서 평생 한 번이라도 삼킨 이물질 이력을 적은 비율은 2%였다. 보호자가 직접 적은 응답이라 정확한 진단 여부는 알 수 없고, 이 내용은 개 기준이다.
  어떤 물건을 치워야 하는지 이 자료에 나오나요? | 나오지 않는다. 치워 둘 물건은 일반적인 상식에 따른 안내이며, 우리 집 아이에게 맞는 방법은 담당 수의사와 상의하는 것이 좋다.
 sources: Cross-sectional survey of 43,517 dogs in the Dog Aging Project identifies owner-reported lifetime prevalence and characteristics of gastrointestinal disease. PMID 39293476 | https://pubmed.ncbi.nlm.nih.gov/39293476/
+date: 2026-12-23
+publish: yes
 ---
 트리 밑에서 반짝이던 장식 하나가 사라진 적 있다.
 빨래 바구니 옆에 있던 양말 한 짝이 보이지 않은 적도 있다.

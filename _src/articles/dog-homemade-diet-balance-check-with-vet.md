@@ -11,6 +11,8 @@ faq: 집에서 만든 밥만 먹여도 영양이 충분한가요? | 충분하다
  재료를 많이 넣거나 보충제를 넣으면 균형이 맞나요? | 그렇게 보장되지 않았다. 재료 수가 많아도, 보충제가 들어 있어도 영양이 균형 잡혔다고 말할 수 없었다. 어떤 재료를 어떻게 넣을지는 수의사와 먼저 상의한다.
  채식 재료로만 만든 집밥은 괜찮은가요? | 개 집밥에서는 동물성 재료가 든 쪽이 단백질과 아연이 더 높았다. 채식 재료만 쓴 쪽은 섬유질·마그네슘·망간이 더 높았지만 아연은 두 쪽 모두 부족했다. 이 내용은 개 기준이며, 고양이는 따로 보아야 한다.
 sources: Influence of number of ingredients, use of supplement and vegetarian or vegan preparation on the composition of homemade diets for dogs and cats. PMID 34798889 | https://pubmed.ncbi.nlm.nih.gov/34798889/
+date: 2026-12-23
+publish: yes
 ---
 냄비에 닭고기와 채소를 삶아 강아지 밥그릇에 담아 준 적 있다.
 인터넷에서 찾은 조리법대로 만들면 사료보다 낫겠다고 생각하는 집이 많다.

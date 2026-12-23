@@ -11,6 +11,8 @@ faq: 반려동물 구급상자에는 무엇을 넣나요? | 머크 수의학 매
  구급상자가 있으면 병원에 안 가도 되나요? | 구급상자는 병원 진료를 대신하지 못한다. 응급일 때는 되도록 빨리 병원에 데려가 확인과 뒤이은 치료를 받는다.
  상자에 넣어 둔 약은 급할 때 바로 먹여도 되나요? | 평소 먹는 약이라도 응급 때 주기 전에 수의사에게 먼저 묻고, 일반 의약품도 주기 전에 수의사에게 확인한다.
 sources: Merck Veterinary Manual(보호자용), First Aid Kit for a Pet | https://www.merckvetmanual.com/special-pet-topics/emergencies/first-aid-kit-for-a-pet
+date: 2026-12-24
+publish: yes
 ---
 개가 산책 중에 발바닥을 베었는데 집에 거즈 한 장이 없던 적 있다.
 급한 마음에 사람 구급함을 뒤지다가 시간만 보내는 집이 많다.

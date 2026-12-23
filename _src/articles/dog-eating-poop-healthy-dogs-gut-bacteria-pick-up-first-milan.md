@@ -11,6 +11,8 @@ faq: 변을 먹는 개는 장이 안 좋은 건가요? | 건강한 개 44마리�
  변을 먹으면 병균이 더 많이 나오나요? | 이 자료에서 살펴본 몇 가지 병원체는 두 무리 모두에서 없거나 드물게 나왔다. 기생충처럼 살펴보지 않은 것도 있어 안전하다는 뜻은 아니다.
  언제 병원에 가야 하나요? | 다 자란 개가 갑자기 변을 먹기 시작했거나 설사, 체중 변화, 식욕 변화가 함께 있으면 병원에서 확인한다.
 sources: Coprophagy in Healthy Dogs Does Not Alter Fecal Core Microbiota or Increase Carriage of Enteropathogens. Animals (Basel) 2026. PMID 42738503 | https://pubmed.ncbi.nlm.nih.gov/42738503/
+date: 2026-12-24
+publish: yes
 ---
 산책길에서 개가 다른 개의 변에 코를 박더니 덥석 문 적 있다.
 집에서 자기 변을 먹고 다가와 얼굴을 핥는 아이도 있다.

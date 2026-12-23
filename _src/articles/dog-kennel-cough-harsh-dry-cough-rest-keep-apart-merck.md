@@ -11,6 +11,8 @@ faq: 켄넬코프는 저절로 낫나요? | 대개 가벼운 병이고 저절로
  기침은 얼마나 오래가나요? | 기침의 세기는 대개 첫 5일 동안 줄어들지만 병 자체는 10~20일 이어진다고 안내돼 있다. 그보다 길어지거나 심해지면 병원에서 확인한다.
  어떤 모습이면 병원에 가야 하나요? | 열, 고름 섞인 콧물, 처짐, 식욕 저하, 가래 끓는 기침이 보이면 대개 다른 감염이 겹쳤다는 신호다. 강아지라면 더 서둘러 병원에 간다.
 sources: Merck Veterinary Manual(보호자용), Tracheobronchitis (Bronchitis) in Dogs — Infectious Tracheobronchitis of Dogs (Kennel Cough) | https://www.merckvetmanual.com/dog-owners/lung-and-airway-disorders-of-dogs/tracheobronchitis-bronchitis-in-dogs
+date: 2026-12-24
+publish: yes
 ---
 연말에 호텔이나 미용실에 맡겼던 개가 집에 와서 컥컥거리는 집이 있다.
 목에 뭐가 걸린 듯 마른기침을 하고, 끝에 헛구역질까지 한다.

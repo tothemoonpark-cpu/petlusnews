@@ -11,6 +11,8 @@ faq: 위로의 말을 듣고도 마음이 더 아픈 것은 이상한가요? | �
  떠나보낸 보호자들은 어떤 위로를 바랐나요? | 존중과 공감이 담긴 말, 추억을 함께 나누는 것, 직접 곁에 있어 주는 것, 신체 접촉을 더 바랐다.
  혼자 감당하기 어려우면 어떻게 하나요? | 일상이 오래 흔들린다면 상담이나 진료 같은 전문적인 도움을 받는 것도 좋은 방법이다. 도움을 청하는 일은 약한 것이 아니다.
 sources: "It's Just a Dog, Get over It": Memorable Messages and Support Misalignment in Pet Bereavement. Omega (Westport) 2026. PMID 41830503 | https://pubmed.ncbi.nlm.nih.gov/41830503/
+date: 2026-12-24
+publish: yes
 ---
 아이를 보내고 난 뒤 "그래도 오래 살았잖아"라는 말을 들은 적 있다.
 틀린 말이 아닌데도 가슴 한쪽이 내려앉는다.

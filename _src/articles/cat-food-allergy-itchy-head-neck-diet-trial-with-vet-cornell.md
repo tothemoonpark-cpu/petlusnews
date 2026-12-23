@@ -11,6 +11,8 @@ faq: 고양이 음식 알레르기는 어떤 모습인가요? | 가려운 피부
  몇 년째 같은 사료를 먹었는데도 생길 수 있나요? | 그렇다. 어느 나이에나 생길 수 있고, 여러 해 같은 식단을 먹어 온 고양이에게도 생길 수 있다고 안내돼 있다.
  원인 재료는 어떻게 찾나요? | 먹어 본 적 없는 단백질과 탄수화물로 만든 식단과 물만 8~10주 먹여 증상이 가라앉는지 본 뒤, 예전 재료를 하나씩 되돌려 보며 찾는다. 수의사와 함께 계획한다.
 sources: Cornell Feline Health Center, Food Allergies | https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/food-allergies
+date: 2026-12-24
+publish: yes
 ---
 고양이가 귀 뒤와 목을 피가 날 만큼 긁는 집이 있다.
 사료가 안 맞나 싶어 이것저것 바꿔 보지만 나아지지 않는다.

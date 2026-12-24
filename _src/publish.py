@@ -106,6 +106,9 @@ if os.path.isdir(out) and not [p for p in problems if '실패' in p]:
     shutil.copyfile(os.path.join(tgt,'feed.xml'),os.path.join(tgt,'news','feed.xml'))   # 2026-12-24 구글이 알고 있는 옛 주소 /news/feed.xml 이 404 가 되지 않게 같은 내용을 둔다
     feed=open(os.path.join(tgt,'feed.xml'),encoding='utf-8').read()
     if '<pubDate>%s<'%TODAY not in feed: problems.append('빌드된 feed.xml 에 오늘(%s) pubDate 없음'%TODAY)
+    if not DRY:   # 2026-12-24 끊긴 주소 검사(서치콘솔 404 재발방지)
+        sys.path.insert(0,os.path.join(ROOT,'_src')); import link_check
+        for p_,v_ in list(link_check.check(ROOT).items())[:10]: warns.append('끊긴 주소 %s ← %d쪽(예 %s) — 게재는 계속, 고칠 것'%(p_,len(v_),v_[0]))
     sm=open(os.path.join(tgt,'sitemap.xml'),encoding='utf-8').read()
     for a in have_today:
         meta,_,_=fm(os.path.join(ARTS,a)); u='news/%s.html'%meta['slug']

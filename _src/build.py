@@ -7,7 +7,7 @@ HEAD='''<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="v
 <link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" href="/img/icon-512.png"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png"><meta name="theme-color" content="#15233D"><meta name="naver-site-verification" content="a41504f54d8ca8a9d811a2c747599f601df6ccf3"><meta name="google-site-verification" content="UarPQjnbLLQOrz9SbC_ddajic1QH1zQVwLeKBuEro7o">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=IBM+Plex+Sans+KR:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css"><link rel="alternate" type="application/rss+xml" title="펫러스뉴스" href="feed.xml">
+<link rel="stylesheet" href="style.css"><link rel="alternate" type="application/rss+xml" title="펫러스뉴스" href="https://petlusnews.com/feed.xml">
 <script type="application/ld+json">{{"@context":"https://schema.org","@type":"NewsMediaOrganization","name":"펫러스뉴스","alternateName":"PETLUS NEWS","url":"https://petlusnews.com/","email":"tothemoon_park@naver.com","logo":{{"@type":"ImageObject","url":"https://petlusnews.com/img/logo.png","width":600,"height":60}},"image":"https://petlusnews.com/img/og.png","founder":{{"@type":"Person","name":"박근필","jobTitle":"수의사"}}}}</script>
 </head><body>
 <header><div class="wrap">

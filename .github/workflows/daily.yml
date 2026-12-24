@@ -51,7 +51,7 @@ jobs:
         run: |
           TODAY="${PN_TODAY:-$(TZ=Asia/Seoul date +%F)}"
           for i in $(seq 1 30); do
-            if curl -s https://petlusnews.com/feed.xml | grep -q "<pubDate>${TODAY}<"; then echo "라이브 확인: ${TODAY}"; exit 0; fi
+            if curl -s https://petlusnews.com/feed.xml | grep -q "<pubDate>$(LC_ALL=C date -d "$TODAY" "+%a, %d %b %Y")"; then echo "라이브 확인: ${TODAY}"; exit 0; fi
             sleep 30
           done
           echo "라이브 feed에 ${TODAY} 없음"; exit 1

@@ -44,7 +44,7 @@ sources: The Impact of Continuing Bonds Between Pet Owners and Their Pets Follow
 
 어떤 끈이 맞는지는 사람마다 다르다.
 여러 연구를 모아 살핀 글이라 한 가지 방법을 권하지는 않는다.
-물건을 두는 쪽도, 정리하는 쪽도 틀린 것이 아니다.
+물건을 그대로 두어도 되고, 정리해도 된다.
 펫로스 증후군(펫로스 신드롬)이라 불리는 슬픔 속에서 무엇을 간직할지는 내가 정해도 된다.
 
 ## 오늘 저녁에는

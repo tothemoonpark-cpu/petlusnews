@@ -105,7 +105,8 @@ if os.path.isdir(out) and not [p for p in problems if '실패' in p]:
     say('복사 %d개 → %s'%(n,'(미리보기) '+tgt if DRY else '저장소 루트'))
     shutil.copyfile(os.path.join(tgt,'feed.xml'),os.path.join(tgt,'news','feed.xml'))   # 2026-12-24 구글이 알고 있는 옛 주소 /news/feed.xml 이 404 가 되지 않게 같은 내용을 둔다
     feed=open(os.path.join(tgt,'feed.xml'),encoding='utf-8').read()
-    if '<pubDate>%s<'%TODAY not in feed: problems.append('빌드된 feed.xml 에 오늘(%s) pubDate 없음'%TODAY)
+    import datetime as _d, email.utils as _e; _rf=_e.format_datetime(_d.datetime.fromisoformat(str(TODAY)).replace(hour=7,tzinfo=_d.timezone(_d.timedelta(hours=9))))
+    if '<pubDate>%s<'%_rf not in feed: problems.append('빌드된 feed.xml 에 오늘(%s) pubDate 없음'%TODAY)
     if not DRY:   # 2026-12-24 끊긴 주소 검사(서치콘솔 404 재발방지)
         sys.path.insert(0,os.path.join(ROOT,'_src')); import link_check
         for p_,v_ in list(link_check.check(ROOT).items())[:10]: warns.append('끊긴 주소 %s ← %d쪽(예 %s) — 게재는 계속, 고칠 것'%(p_,len(v_),v_[0]))

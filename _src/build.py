@@ -332,7 +332,9 @@ if arts:
         pg=HEAD.format(title=sec+' 기사 — 펫러스뉴스',desc=desc,path=fn+'.html')
         pg=pg.replace('class="c-%s"'%fn,'class="c-%s" aria-current="page"'%fn,1)
         open(fn+'.html','w',encoding='utf-8').write(pg+'<h2 class="latest">'+sec+' <span style="font-weight:400;font-size:.7em">기사 '+str(len(sa))+'편</span></h2><p class="lead">'+desc+'</p><ul class="list">'+lst2+'</ul>'+extra+'<p><a href="./">전체 기사 보기</a></p>'+FOOT)
-    items=''.join(f'<item><title>{html.escape(a["title"])}</title><link>https://petlusnews.com/news/{a["slug"]}.html</link><description>{html.escape(a["summary"])}</description><pubDate>{a["date"]}</pubDate></item>' for a in arts[:30])
+    import datetime as _dt, email.utils as _eu   # 2026-12-24: RSS 날짜는 표준 형식(RFC 822)이어야 구독기·검색엔진이 읽는다
+    rfc822=lambda d: _eu.format_datetime(_dt.datetime.fromisoformat(d[:10]).replace(hour=7,tzinfo=_dt.timezone(_dt.timedelta(hours=9))))
+    items=''.join(f'<item><title>{html.escape(a["title"])}</title><link>https://petlusnews.com/news/{a["slug"]}.html</link><description>{html.escape(a["summary"])}</description><guid>https://petlusnews.com/news/{a["slug"]}.html</guid><pubDate>{rfc822(a["date"])}</pubDate></item>' for a in arts[:30])
     open('feed.xml','w',encoding='utf-8').write(f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>펫러스뉴스</title><link>https://petlusnews.com/</link><description>반려동물·펫로스 전문 인터넷신문</description>{items}</channel></rss>')
     urls=['','health.html','nutrition.html','behavior.html','life.html','loss.html','about.html','publisher.html','youth.html','privacy.html']+['news/'+a['slug']+'.html' for a in arts]
     open('sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>https://petlusnews.com/{p}</loc></url>' for p in urls)+'</urlset>\n')

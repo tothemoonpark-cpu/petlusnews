@@ -103,6 +103,7 @@ if os.path.isdir(out) and not [p for p in problems if '실패' in p]:
                 rel=os.path.relpath(fp,base); dst=os.path.join(tgt,rel); os.makedirs(os.path.dirname(dst),exist_ok=True)
                 shutil.copyfile(fp,dst); n+=1
     say('복사 %d개 → %s'%(n,'(미리보기) '+tgt if DRY else '저장소 루트'))
+    shutil.copyfile(os.path.join(tgt,'feed.xml'),os.path.join(tgt,'news','feed.xml'))   # 2026-12-24 구글이 알고 있는 옛 주소 /news/feed.xml 이 404 가 되지 않게 같은 내용을 둔다
     feed=open(os.path.join(tgt,'feed.xml'),encoding='utf-8').read()
     if '<pubDate>%s<'%TODAY not in feed: problems.append('빌드된 feed.xml 에 오늘(%s) pubDate 없음'%TODAY)
     sm=open(os.path.join(tgt,'sitemap.xml'),encoding='utf-8').read()

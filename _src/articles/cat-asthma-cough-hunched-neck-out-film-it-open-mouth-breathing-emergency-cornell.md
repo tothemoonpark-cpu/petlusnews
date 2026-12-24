@@ -11,6 +11,8 @@ faq: 고양이 천식은 어떤 모습인가요? | 숨쉬기 힘들어함, 쌕�
  고양이 천식은 완치되나요? | 완전히 낫는 병은 아니라고 안내돼 있다. 다만 숨 쉬는 모습과 기침을 잘 지켜보고 필요할 때 치료받으면 여러 해 잘 지낼 수 있다.
  공기청정기를 쓰면 나아지나요? | 실내 공기를 맑게 하고 원인 물질을 피하는 방법은 사람 천식에서 도움이 돼 권해지기도 하지만, 고양이 천식에서는 엄밀히 검증되지 않았다.
 sources: Cornell Feline Health Center, Feline Asthma: What You Need To Know (2014년 7월 갱신) | https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feline-asthma-what-you-need-know
+date: 2026-12-25
+publish: yes
 ---
 고양이가 바닥에 납작 엎드려 목을 쭉 빼고 캑캑거린 적 있다.
 헤어볼을 토하려나 싶어 기다렸는데 아무것도 나오지 않는다.

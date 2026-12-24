@@ -11,6 +11,8 @@ faq: 고양이가 먹을 것이 아닌 물건을 먹으려는 일은 흔한가�
  이사하면 이런 행동이 생기나요? | 생후 6~12개월 무렵의 이사, 세 들어 사는 집, 생후 2~4개월 무렵 개가 없는 집에서 세 시점 내내 이어지는 경우가 더 많았다. 함께 나타났다는 뜻이지 원인이라는 뜻은 아니다.
  언제 병원에 가야 하나요? | 끈이나 비닐 같은 것을 삼킨 것 같거나, 토하고 밥을 먹지 않으면 바로 병원에 연락한다.
 sources: Owner-Reported Pica in Domestic Cats Enrolled onto a Birth Cohort Study. Animals (Basel) 2021. PMID 33921455 | https://pubmed.ncbi.nlm.nih.gov/33921455/
+date: 2026-12-25
+publish: yes
 ---
 새끼 고양이가 비닐봉지 귀퉁이를 질겅질겅 씹는 집이 있다.
 머리끈이나 이어폰 줄이 사라져 찾아보면 이빨 자국이 나 있다.

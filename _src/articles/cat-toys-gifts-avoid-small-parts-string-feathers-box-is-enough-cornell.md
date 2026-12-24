@@ -11,6 +11,8 @@ faq: 고양이 장난감에서 무엇을 피해야 하나요? | 작은 조각이
  비싼 장난감이 더 좋은가요? | 꼭 그렇지 않다. 종이봉투, 종이 상자, 탁구공도 고양이에게 아주 즐거운 놀잇감이 된다고 안내돼 있다.
  금방 싫증을 내면 어떻게 하나요? | 장난감을 돌려 가며 내어 주면 싫증을 막는 데 좋은 방법이 된다. 걱정되는 장난감이 있으면 수의사에게 묻는다.
 sources: Cornell Feline Health Center, Safe toys and gifts | https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/safe-toys-and-gifts
+date: 2026-12-25
+publish: yes
 ---
 연말이라 고양이에게도 선물 하나 사 주고 싶은 날이다.
 깃털 달린 낚싯대, 방울 든 공, 움직이는 장난감이 눈에 들어온다.

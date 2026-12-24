@@ -11,6 +11,8 @@ faq: 자신을 너그럽게 대하는 것이 펫로스와 무슨 관계가 있�
  주변에서 슬픔을 받아 주지 않을 때는요? | 같은 자료에서 주변에 마음을 터놓기 어려운 정도와 우울 사이의 관계도 자신을 너그럽게 대하는 정도에 따라 달라졌다.
  혼자 해 보기 어렵다면 어떻게 하나요? | 우울감이 깊거나 일상이 오래 흔들리면 상담이나 진료 같은 전문적인 도움을 받는 것이 좋은 방법이다.
 sources: Self-Compassion, Social Constraints, and Psychosocial Outcomes in a Pet Bereavement Sample. Omega (Westport) 2021. PMID 30514184 | https://pubmed.ncbi.nlm.nih.gov/30514184/
+date: 2026-12-25
+publish: yes
 ---
 "그때 병원에 하루만 일찍 갔더라면" 하고 혼자 되뇐 적 있다.
 친구가 같은 일을 겪었다면 절대 하지 않을 말을 나에게는 한다.

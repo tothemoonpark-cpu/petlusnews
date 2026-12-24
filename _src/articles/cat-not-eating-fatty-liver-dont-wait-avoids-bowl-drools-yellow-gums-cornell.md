@@ -11,6 +11,8 @@ faq: 고양이가 밥을 안 먹는 것이 왜 위험한가요? | 밥을 거의 
  어떤 고양이에게 생기나요? | 모든 나이와 체형에서 볼 수 있지만 비만한 고양이에게 훨씬 많아 보인다고 한다. 열에 아홉 넘게는 다른 병에 뒤따라 생긴다.
  어떤 모습이 보이나요? | 숨어 지내고, 밥그릇을 무서워하듯 피하고, 밥그릇을 보면 물러나 침을 흘리기도 한다. 귀 안쪽 피부와 잇몸이 노랗게 보일 수 있다.
 sources: Cornell Feline Health Center, Hepatic Lipidosis | https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/hepatic-lipidosis
+date: 2026-12-25
+publish: yes
 ---
 고양이가 밥그릇 앞에 왔다가 냄새만 맡고 돌아서는 날이 있다.
 사료가 질렸나 싶어 다른 캔을 따 줘도 입을 대지 않는다.

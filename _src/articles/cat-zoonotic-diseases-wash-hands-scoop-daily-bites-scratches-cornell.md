@@ -11,6 +11,8 @@ faq: 고양이에게서 병이 옮을 가능성은 큰가요? | 보통 사람이
  무엇을 조심하면 되나요? | 병이 옮는 주요 경로는 변, 물림과 침, 피부나 털 접촉, 할큄이다. 고양이나 화장실을 만진 뒤 손을 씻고, 물리거나 긁히지 않게 조심한다.
  고양이에게 물리거나 긁히면 어떻게 하나요? | 바로 비누와 흐르는 따뜻한 물로 씻는다. 붓거나 진물, 고름이 생기거나 근처 림프절이 부으면 진료를 받는다.
 sources: Cornell Feline Health Center, Zoonotic Disease: What Can I Catch from My Cat? (2017년 3월 갱신) | https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/zoonotic-disease-what-can-i-catch-my-cat
+date: 2026-12-26
+publish: yes
 ---
 고양이와 놀다가 손등을 긁힌 적 있다.
 아기가 있거나 어르신과 함께 사는 집은 괜히 더 마음이 쓰인다.

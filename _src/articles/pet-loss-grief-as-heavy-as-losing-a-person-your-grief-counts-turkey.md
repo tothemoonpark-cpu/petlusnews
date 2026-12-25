@@ -11,6 +11,8 @@ faq: 반려동물을 잃은 슬픔이 사람을 잃은 슬픔만큼 클 수 있�
  주변의 지지는 달랐나요? | 주변에서 받는다고 느끼는 지지도 두 무리 사이에 다르지 않았다. 집중하고 계획하는 힘을 스스로 평가한 결과도 마찬가지였다.
  슬픔이 오래가면 어떻게 하나요? | 몇 주가 지나도 출근이나 끼니가 버겁다면 전문가를 찾아가는 것이 도움이 된다. 그것은 유난이 아니다.
 sources: A Comparative Study of Grief Severity, Executive Functions, and Social Support Following Human Vs. Companion Animal Loss. Omega (Westport) 2026. PMID 42895370 | https://pubmed.ncbi.nlm.nih.gov/42895370/
+date: 2026-12-26
+publish: yes
 ---
 "가족이 돌아가신 것도 아닌데"라는 말을 스스로에게 한 적 있다.
 회사에 며칠 쉬겠다고 말하기도 어렵다.

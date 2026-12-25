@@ -11,6 +11,8 @@ faq: 구토와 역류는 어떻게 다른가요? | 구토는 배 근육이 힘 �
  개가 토하면 물을 끊어야 하나요? | 수액 처치를 받는 경우가 아니면 물을 끊어서는 안 된다고 안내돼 있다. 구토에는 탈수가 따를 수 있어 물을 끊으면 더 나빠질 수 있다. 밥과 물을 어떻게 할지는 수의사에게 묻는다.
  어떤 구토가 걱정스러운가요? | 오래 되풀이되는 구토는 기운 없음, 처짐, 체중 감소, 탈수와 함께 나타날 수 있다. 삼킨 물건이나 독성 물질이 의심되면 바로 병원에 간다.
 sources: Merck Veterinary Manual(보호자용), Vomiting in Dogs | https://www.merckvetmanual.com/dog-owners/digestive-disorders-of-dogs/vomiting-in-dogs
+date: 2026-12-26
+publish: yes
 ---
 새벽에 개가 꿀럭꿀럭 소리를 내더니 바닥에 토해 놓은 적 있다.
 치우면서도 병원에 가야 하나, 아침까지 봐도 되나 망설인다.

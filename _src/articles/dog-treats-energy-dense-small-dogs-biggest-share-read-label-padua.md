@@ -11,6 +11,8 @@ faq: 개 간식의 열량은 어느 정도인가요? | 이탈리아에서 분석
  포장에 적힌 대로 주면 괜찮은가요? | 제조사의 급여 방법을 따랐을 때 몸집이 작은 개가 하루 필요 열량에서 가장 큰 몫을 간식으로 채우게 됐다. 작은 개일수록 양을 따로 따져 볼 필요가 있다.
  성분에 민감한 개는 어떻게 하나요? | 원재료가 뭉뚱그린 분류로 적힌 경우가 많았다. 특정 재료에 민감하거나 영양 조절이 필요한 개는 간식을 고르기 전에 수의사에게 묻는다.
 sources: Study of ingredients and nutrient composition of commercially available treats for dogs. Vet Rec 2018. PMID 29263289 | https://pubmed.ncbi.nlm.nih.gov/29263289/
+date: 2026-12-26
+publish: yes
 ---
 간식 봉지 뒷면에 "하루 두세 개"라고 적혀 있어 그대로 준 적 있다.
 큰 개도 작은 개도 같은 봉지를 먹는데 양은 비슷하게 적혀 있다.

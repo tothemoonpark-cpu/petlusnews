@@ -11,6 +11,8 @@ faq: 육포 간식이 개에게 문제를 일으킬 수 있나요? | 육포 간�
  어떤 모습이 보였나요? | 덴마크에서 살펴본 30마리에서는 물을 많이 마심, 소변이 늚, 기운 없음, 체중 감소가 흔했다. 겉으로 아무 증상이 없는 개도 있었다.
  회복되나요? | 많은 개에서 증상과 소변의 당이 사라졌다. 다만 모든 개가 그런 것은 아니었고, 판단과 치료는 수의사가 한다.
 sources: Outcome of Acquired Fanconi Syndrome Associated with Ingestion of Jerky Treats in 30 Dogs. Animals (Basel) 2022. PMID 36428419 | https://pubmed.ncbi.nlm.nih.gov/36428419/
+date: 2026-12-27
+publish: yes
 ---
 닭가슴살 육포를 유난히 좋아해서 하루에도 몇 개씩 받아먹는 개가 있다.
 요즘 들어 물그릇이 금방 비고, 배변 패드가 빨리 젖는다.

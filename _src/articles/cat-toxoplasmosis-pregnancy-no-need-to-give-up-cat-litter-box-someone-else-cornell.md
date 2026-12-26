@@ -11,6 +11,8 @@ faq: 임신하면 고양이를 다른 곳에 보내야 하나요? | 예전에는
  무엇을 가장 조심해야 하나요? | 코넬대가 중요한 순서대로 든 수칙의 첫머리는 날고기나 덜 익힌 고기를 먹지 않는 것, 씻지 않은 과일과 채소를 먹지 않는 것이다. 고양이 화장실은 임신부나 면역이 약한 사람이 치우지 않는다.
  예방 주사가 있나요? | 동물과 사람 모두 톡소플라스마증을 막는 백신은 없다고 안내돼 있다.
 sources: Cornell Feline Health Center, Toxoplasmosis in Cats (2018년 6월 갱신) | https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/toxoplasmosis-cats
+date: 2026-12-27
+publish: yes
 ---
 임신 소식을 알리자 어른들이 고양이부터 걱정하는 집이 있다.
 "애 생겼으면 고양이는 보내야지"라는 말에 마음이 무거워진다.

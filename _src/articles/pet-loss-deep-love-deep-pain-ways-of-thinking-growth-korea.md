@@ -11,6 +11,8 @@ faq: 애착이 깊으면 더 아픈가요? | 삼육대학교 소속 연구진이
  어떤 생각 습관이 도움이 됐나요? | 일어난 일을 받아들이고, 시야를 넓혀 보고, 긍정적인 쪽에도 눈을 돌리는 습관을 가진 사람은 애착이 아픔으로 이어지는 정도가 덜했고 성장으로 이어지는 정도는 더 컸다. 한 시점의 응답이라 원인과 결과로 말할 수는 없다.
  억지로 긍정적으로 생각해야 하나요? | 그렇지 않다. 슬픔을 건너뛰라는 뜻이 아니다. 생각을 혼자 바꾸기 어렵다면 상담 전문가와 함께 살펴보는 방법이 있다.
 sources: Relationship between Attachment to Pet and Post-Traumatic Growth after Pet Loss: Mediated Moderating Effect of Cognitive Emotion Regulation Strategy through Separation Pain. Behav Sci (Basel) 2022. PMID 36004862 | https://pubmed.ncbi.nlm.nih.gov/36004862/
+date: 2026-12-27
+publish: yes
 ---
 아이가 떠난 지 한참인데도 빈 방석을 보면 숨이 막힌다.
 이렇게까지 아픈 것은 내가 너무 정을 줘서인가 싶다.

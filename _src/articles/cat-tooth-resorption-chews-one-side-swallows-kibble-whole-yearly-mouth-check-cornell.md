@@ -11,6 +11,8 @@ faq: 고양이 치아 흡수는 흔한가요? | 흔하다. 고양이의 20~60%�
  어떤 모습으로 알 수 있나요? | 식욕은 평소 같은데 고개를 기울여 한쪽으로만 씹거나, 사료를 씹지 않고 삼키거나, 음식이 입에서 떨어지거나, 갑자기 부드러운 음식을 더 좋아할 수 있다.
  어떻게 확인하고 치료하나요? | 입안 전체 엑스레이로 확인하는 것이 가장 좋은 방법이고, 확인되면 해당 이빨을 뽑는 것이 유일하게 효과 있는 치료라고 안내돼 있다. 판단은 수의사가 한다.
 sources: Cornell Feline Health Center, Tooth Resorption | https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/tooth-resorption
+date: 2026-12-27
+publish: yes
 ---
 고양이가 사료를 먹다가 고개를 한쪽으로 갸웃하는 모습을 본 적 있다.
 알갱이가 입 밖으로 툭 떨어지고, 씹지 않고 꿀꺽 삼키기도 한다.

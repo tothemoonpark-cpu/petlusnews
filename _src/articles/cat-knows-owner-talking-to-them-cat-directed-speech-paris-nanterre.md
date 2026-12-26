@@ -11,6 +11,8 @@ faq: 고양이는 보호자가 자기에게 하는 말을 구별하나요? | 프
  낯선 사람이 말해도 같은가요? | 낯선 사람의 목소리로 들려주었을 때는 두 말투를 구별하는 것처럼 보이지 않았다.
  말을 많이 걸면 사이가 좋아지나요? | 이 실험은 말을 거는 것이 사이를 좋게 한다고 확인한 것이 아니다. 고양이에게 일대일 관계가 중요하다는 점을 보여 준다고 연구진은 해석했다.
 sources: Discrimination of cat-directed speech from human-directed speech in a population of indoor companion cats (Felis catus). Anim Cogn 2023. PMID 36280656 | https://pubmed.ncbi.nlm.nih.gov/36280656/
+date: 2026-12-27
+publish: yes
 ---
 퇴근해서 "우리 애기 잘 있었어?" 하고 불러도 고양이는 쳐다보지도 않는다.
 귀만 살짝 움직이고 다시 눈을 감는다.

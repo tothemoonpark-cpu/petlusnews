@@ -11,6 +11,8 @@ faq: 펫로스를 글로 적는 것이 도움이 되나요? | 미국과 프랑�
  보호자들의 글에서 어떤 이야기가 나왔나요? | 인정과 지지의 부족, 상실의 무게, 사람과 반려동물 사이 관계의 특별함, 떠난 뒤에도 이어지는 유대, 이렇게 네 가지 주제가 나왔다.
  글로 적어도 힘들면 어떻게 하나요? | 글쓰기는 여러 길 가운데 하나다. 힘든 날이 이어지면 상담이나 진료 같은 전문적인 도움과 함께해도 좋다.
 sources: Online survey as empathic bridging for the disenfranchised grief of pet loss. Omega (Westport) 2014. PMID 25304868 | https://pubmed.ncbi.nlm.nih.gov/25304868/
+date: 2026-12-28
+publish: yes
 ---
 아이가 떠난 이야기를 꺼냈다가 "아직도 그 얘기야?"라는 말을 들은 적 있다.
 그 뒤로는 입을 닫게 된다.

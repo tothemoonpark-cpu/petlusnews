@@ -11,6 +11,8 @@ faq: 개 췌장염은 왜 생기나요? | 대부분은 뚜렷한 원인을 찾�
  어떤 증상이 나타나나요? | 심한 췌장염에서는 식욕 상실, 구토, 기운 없음, 복통, 탈수, 설사가 가장 흔하다. 가벼우면 증상이 없거나 식욕 저하, 처짐, 설사처럼 뚜렷하지 않을 수 있다.
  집에서 굶기면 되나요? | 입으로 먹고 마시는 것을 모두 끊는 방법은 구토가 조절되지 않을 때만 권한다고 안내돼 있다. 굶길지 말지는 집에서 정하지 않고 수의사가 판단한다.
 sources: Merck Veterinary Manual(보호자용), Pancreatitis and Other Disorders of the Pancreas in Dogs (2024년 12월 갱신) | https://www.merckvetmanual.com/dog-owners/digestive-disorders-of-dogs/pancreatitis-and-other-disorders-of-the-pancreas-in-dogs
+date: 2026-12-28
+publish: yes
 ---
 송년 모임 뒤 식탁에 남은 갈비를 개가 싹 먹어 치운 집이 있다.
 그날 밤부터 토하고, 등을 구부린 채 구석에 웅크린다.

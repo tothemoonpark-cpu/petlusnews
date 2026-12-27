@@ -11,6 +11,8 @@ faq: 먹는 것 때문에 개의 갑상샘 수치가 높아질 수 있나요? | 
  끊으면 돌아오나요? | 보고된 14마리는 의심되는 제품을 끊고 4주 이상 지난 뒤 모두 수치가 정상 범위였고, 있던 증상도 사라졌다.
  고기 간식은 모두 위험한가요? | 그렇지 않다. 특정 제품에서 확인된 드문 사례다. 어떤 제품인지는 초록에 나와 있지 않다. 걱정되면 수의사에게 묻는다.
 sources: Exogenous thyrotoxicosis in dogs attributable to consumption of all-meat commercial dog food or treats containing excessive thyroid hormone: 14 cases (2008-2013). J Am Vet Med Assoc 2015. PMID 25517332 | https://pubmed.ncbi.nlm.nih.gov/25517332/
+date: 2026-12-28
+publish: yes
 ---
 건강검진에서 개의 갑상샘 수치가 높다는 말을 들은 집이 있다.
 개에게는 드문 결과라며 수의사도 고개를 갸웃한다.

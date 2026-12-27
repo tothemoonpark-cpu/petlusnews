@@ -11,6 +11,8 @@ faq: 개가 장난감에 중독될 수 있나요? | 스위스에서 놀이 의�
  어떤 모습이었나요? | 장난감에 지나치게 매달리고, 다른 자극에는 반응이 줄고, 장난감을 얻으려고 끈질기게 애쓰는 모습이었다. 보호자가 답한 평소 행동도 실험 결과와 맞아떨어졌다.
  공놀이를 끊어야 하나요? | 이 연구는 놀이를 끊으라고 권하지 않았다. 놀이 때문에 밥, 휴식, 산책이 어려워질 정도라면 수의사나 행동 전문 수의사와 상의한다.
 sources: Addictive-like behavioural traits in pet dogs with extreme motivation for toy play. Sci Rep 2025. PMID 41068197 | https://pubmed.ncbi.nlm.nih.gov/41068197/
+date: 2026-12-28
+publish: yes
 ---
 공을 치웠는데도 서랍 앞에서 한 시간째 낑낑거리는 개가 있다.
 간식을 내밀어도, 이름을 불러도 눈은 공이 있던 자리에 가 있다.

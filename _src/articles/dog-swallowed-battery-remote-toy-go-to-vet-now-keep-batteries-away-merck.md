@@ -11,6 +11,8 @@ faq: 개가 건전지를 삼키면 왜 위험한가요? | 알칼리 건전지는
  단추 모양 전지는 더 위험한가요? | 원반 모양의 리튬 전지는 식도에 걸려 식도 벽에 전류를 일으키고, 둥근 궤양을 만들어 구멍으로 이어질 수 있다. 작은 전지는 숨길로 넘어가 숨을 막을 위험도 있다.
  어떤 물건을 조심해야 하나요? | 리모컨, 보청기, 장난감, 시계, 컴퓨터, 계산기 등 많은 가정용 전자 제품에 건전지가 들어 있다.
 sources: Merck Veterinary Manual(보호자용), Household Hazards — Alkaline Batteries (2026년 5월 갱신) | https://www.merckvetmanual.com/special-pet-topics/poisoning/household-hazards
+date: 2026-12-28
+publish: yes
 ---
 소파 밑에서 이빨 자국이 난 리모컨을 발견한 적 있다.
 뒤 뚜껑이 열려 있고 건전지 하나가 보이지 않는다.

@@ -11,6 +11,8 @@ faq: 고양이 비대성 심근증은 어떤 병인가요? | 심장 근육 벽�
  겉으로 건강해 보여도 이 병이 있을 수 있나요? | 그럴 수 있다. 이 병이 있는 고양이 가운데 많은 수가 아파 보이지 않는다고 안내돼 있다. 일부는 숨이 가쁘거나 입을 벌리고 숨을 쉬고, 기운이 없어진다.
  어떻게 진단하나요? | 심장 초음파로 진단한다. 다만 고혈압이나 갑상샘 기능 항진증도 심장 벽을 비슷하게 두껍게 만들 수 있어, 이런 병이 아닌지 먼저 확인한다.
 sources: Cornell Feline Health Center, Hypertrophic Cardiomyopathy (2025년 5월 갱신) | https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/hypertrophic-cardiomyopathy
+date: 2026-12-30
+publish: yes
 ---
 어제까지 잘 놀던 고양이가 입을 벌린 채 배를 들썩이며 숨을 쉰다.
 더워서 그런가 싶어 창문을 열어 둔다.

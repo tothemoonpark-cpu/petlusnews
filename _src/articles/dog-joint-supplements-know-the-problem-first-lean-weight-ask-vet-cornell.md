@@ -11,6 +11,8 @@ faq: 관절 영양제를 먹이면 관절염이 낫나요? | 낫게 하지는 �
  영양제는 아무 제품이나 골라도 되나요? | 영양제는 약처럼 규제받지 않아 표시된 성분이 실제로 들어 있지 않을 수 있다. 수의사가 권하는 제품이나 미국 동물영양제협의회(NASC) 인증 표시가 있는 제품을 쓰라고 안내돼 있다.
  살이 찐 개에게도 생선 기름 영양제가 괜찮은가요? | 코넬대 수의사는 기름의 열량이 높아 과체중이거나 과체중에 가까운 개에게는 권하지 않는다고 했다. 과체중인 개는 체중을 줄이는 것만으로 관절 통증이 크게 줄어드는 일이 많다.
 sources: Cornell Riney Canine Health Center, How joint supplements can help with orthopedic conditions | https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-information/how-joint-supplements-can-help-orthopedic-conditions
+date: 2026-12-30
+publish: yes
 ---
 나이 든 개가 일어날 때 뒷다리를 한참 떤다.
 인터넷에서 후기가 좋은 관절 영양제를 장바구니에 담아 둔 집이 많다.

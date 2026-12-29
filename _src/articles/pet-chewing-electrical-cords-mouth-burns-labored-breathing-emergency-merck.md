@@ -11,6 +11,8 @@ faq: 전선을 씹고도 멀쩡해 보이면 지켜봐도 되나요? | 지켜보
  전선을 씹으면 어떤 일이 생길 수 있나요? | 입안에 화상을 입을 수 있고, 폐에 물이 찰 수도 있다. 감전으로 의식을 잃었다가 몇 분이나 몇 시간 뒤에 회복해도 마비 같은 신경 손상이 며칠, 몇 주, 또는 영구히 남을 수 있다.
  감전된 동물을 발견하면 어떻게 하나요? | 먼저 사람의 안전을 살핀다. 전기가 아직 흐르고 있을 수 있어 위험하다고 안내돼 있다. 그런 다음 바로 병원에 연락한다.
 sources: Merck Veterinary Manual(보호자용), Lightning Strike and Electrical Injury (2025년 12월 갱신) | https://www.merckvetmanual.com/special-pet-topics/emergencies/lightning-strike-and-electrical-injury
+date: 2026-12-30
+publish: yes
 ---
 겨울에는 전기장판과 난로, 충전기 선이 바닥에 늘어난다.
 이갈이를 하는 강아지가 그 선을 물고 있는 것을 본 적 있다.

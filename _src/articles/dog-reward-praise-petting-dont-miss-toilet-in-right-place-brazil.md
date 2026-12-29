@@ -11,6 +11,8 @@ faq: 보호자들은 개의 어떤 행동을 자주 칭찬하나요? | 브라질
  배변은 왜 덜 칭찬받나요? | 연구진은 제자리 배변이 대개 나중에야 알아채는 행동이기 때문이라고 보았다. 보호자가 바로 알아챌 수 있는 행동일수록 더 자주 보상받았다.
  어떤 보상을 가장 많이 쓰나요? | 쓰다듬기와 칭찬이었다. 연구진은 가장 쓰기 편한 보상이어서 그럴 가능성이 크다고 보았다. 이 설문은 어떤 보상이 더 효과가 좋은지를 잰 것은 아니다.
 sources: Owners Frequently Report that They Reward Behaviors of Dogs by Petting and Praising, Especially When Dogs Respond Correctly to Commands and Play with Their Toys. J Appl Anim Welf Sci 2020. PMID 31918568 | https://pubmed.ncbi.nlm.nih.gov/31918568/
+date: 2026-12-30
+publish: yes
 ---
 "앉아"를 해내면 곧바로 "옳지" 소리가 나온다.
 그런데 개가 배변 패드에 정확히 볼일을 본 것은 저녁에 치우다가 알게 된다.

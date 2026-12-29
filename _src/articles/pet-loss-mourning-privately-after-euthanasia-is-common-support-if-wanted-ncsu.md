@@ -11,6 +11,8 @@ faq: 혼자 조용히 슬퍼하는 것은 잘못된 방법인가요? | 잘못된
  다른 보호자들은 또 무엇에서 위안을 얻었나요? | 주변 사람에게 기댔다는 답이 절반을 넘었다. 새 반려동물을 맞았다는 답, 신앙이나 기도에 기댔다는 답도 있었다. 지지 모임에 참여했다는 답은 아주 적었다.
  혼자 견디기 벅차면 어떻게 하나요? | 혼자 애도하는 것과 도움을 받는 것은 함께 갈 수 있다. 일상이 오래 흔들리거나 벅차다고 느끼면 상담이나 진료를 받아 본다. 다니던 동물병원에 도움받을 곳을 물어봐도 된다.
 sources: A National Survey of Companion Animal Owners' Self-Reported Methods of Coping Following Euthanasia. Vet Sci 2020. PMID 32645978 | https://pubmed.ncbi.nlm.nih.gov/32645978/
+date: 2026-12-30
+publish: yes
 ---
 아이를 보내고 돌아온 날, 누구에게도 연락하지 않았다.
 회사에서는 평소처럼 일하고, 집에 와서 혼자 운다.

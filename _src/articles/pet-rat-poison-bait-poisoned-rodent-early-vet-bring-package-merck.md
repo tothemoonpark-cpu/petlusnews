@@ -11,6 +11,8 @@ faq: 쥐약을 직접 먹지 않아도 중독될 수 있나요? | 그럴 수 있
  쥐약을 먹으면 어떤 증상이 나타나나요? | 쥐약 종류에 따라 다르다. 피가 굳지 않게 하는 쥐약은 반려동물 중독의 가장 흔한 원인이고, 코나 눈, 소변, 장에서 피가 나거나 기운이 없어질 수 있다. 피가 나기 전에 처지고 밥을 먹지 않는 모습이 먼저 보인다.
  증상이 없으면 지켜봐도 되나요? | 기다리지 않는다. 일찍 병원에서 손을 쓰는 것이 치료가 잘될 가장 좋은 기회라고 안내돼 있다. 쥐약 포장을 챙겨 간다.
 sources: Merck Veterinary Manual(보호자용), Rodenticide Poisoning (2026년 5월 갱신) | https://www.merckvetmanual.com/special-pet-topics/poisoning/rodenticide-poisoning
+date: 2026-12-29
+publish: yes
 ---
 겨울이 되면 창고나 베란다에 쥐가 들어 쥐약을 놓는 집이 있다.
 구석에 둔 미끼를 까맣게 잊고 지낸다.

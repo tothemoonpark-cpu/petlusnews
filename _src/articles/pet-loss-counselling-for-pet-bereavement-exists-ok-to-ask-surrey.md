@@ -11,6 +11,8 @@ faq: 반려동물을 떠나보낸 일로 상담을 받아도 되나요? | 받아
  그 상담이 효과가 있다는 것이 확인됐나요? | 이 자료는 상담사 여섯 명의 경험을 들은 첫 단계의 면담이고, 효과를 잰 것은 아니다. 연구진도 상담을 받은 보호자의 경험을 살피는 일이 앞으로 필요하다고 적었다.
  언제 도움을 청하면 좋을까요? | 정해진 때는 없다. 잠, 식사, 일 같은 일상이 오래 흔들리거나 혼자 감당하기 벅차다고 느끼면 상담이나 진료를 받아 본다.
 sources: Coping with Animal Companion Loss: A Thematic Analysis of Pet Bereavement Counselling. Omega (Westport) 2024. PMID 35195021 | https://pubmed.ncbi.nlm.nih.gov/35195021/
+date: 2026-12-29
+publish: yes
 ---
 아이를 보낸 지 몇 주가 지났는데도 일이 손에 잡히지 않는다.
 상담을 받아 볼까 하다가도 "동물 일로 상담까지 받나" 하는 생각에 멈춘다.

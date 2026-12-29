@@ -11,6 +11,8 @@ faq: 개가 엉덩이를 바닥에 끄는 것은 왜 그런가요? | 여러 까�
  어떤 개에게 잘 생기나요? | 작은 품종이 잘 걸리고, 대형견이나 초대형견은 드물다고 안내돼 있다. 비만한 개에서 근육의 긴장도가 떨어지는 것도 항문낭이 막히는 흔한 원인으로 꼽힌다.
  병원에서는 어떻게 하나요? | 수의사가 직장 검사로 진단하고, 막힌 항문낭은 손으로 짜낼 수 있는 경우가 많다. 감염이나 종양이 의심되면 검사를 더 할 수 있다.
 sources: Merck Veterinary Manual(보호자용), Disorders of the Rectum and Anus in Dogs (2024년 9월 갱신) | https://www.merckvetmanual.com/dog-owners/digestive-disorders-of-dogs/disorders-of-the-rectum-and-anus-in-dogs
+date: 2026-12-29
+publish: yes
 ---
 거실 바닥에 앉은 개가 엉덩이를 댄 채 앞발로 몸을 끌고 간다.
 우스운 모습이라 사진부터 찍은 집이 많다.

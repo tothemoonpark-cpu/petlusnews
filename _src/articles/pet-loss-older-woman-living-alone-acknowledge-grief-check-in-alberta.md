@@ -11,6 +11,8 @@ faq: 혼자 사는 어르신에게 반려동물의 죽음은 어떤 일인가요
  가족은 무엇을 할 수 있나요? | 연구진은 이 슬픔을 알아주고 돌보는 일이 중요하다고 보았다. 가족이 할 일을 따로 정해 준 자료는 아니지만, 슬픔을 가볍게 넘기지 않고 안부를 묻는 것이 그 출발이 될 수 있다.
  전문적인 도움이 필요한 때는 언제인가요? | 식사와 잠, 바깥출입이 오래 흔들리거나 혼자 감당하기 벅차 보이면 상담이나 진료를 함께 알아본다. 도움을 받는 일은 약한 것이 아니다.
 sources: Older women's experiences of companion animal death: impacts on well-being and aging-in-place. BMC Geriatr 2021. PMID 34425778 | https://pubmed.ncbi.nlm.nih.gov/34425778/
+date: 2026-12-31
+publish: yes
 ---
 혼자 지내시는 어머니가 십 년 넘게 함께한 개를 보냈다.
 전화하면 "괜찮다"고만 하신다.

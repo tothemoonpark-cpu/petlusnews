@@ -11,6 +11,8 @@ faq: 고양이가 털을 핥아 뽑는 것은 스트레스 때문인가요? | �
  어떤 원인이 많았나요? | 절반이 넘는 고양이에게서 음식에 대한 이상 반응이 진단됐다. 피부 조직 검사에서 이상이 없던 고양이 가운데에도 음식 이상 반응이나 아토피가 있는 경우가 있었다.
  병원에서는 무엇을 확인하나요? | 이 자료에서는 피부 긁어내기 검사, 털 곰팡이 배양, 기생충 약에 대한 반응, 제외 식이, 아토피와 호르몬 질환 평가, 피부 조직 검사를 차례로 했다. 어떤 검사를 할지는 수의사가 정한다.
 sources: Underlying medical conditions in cats with presumptive psychogenic alopecia. J Am Vet Med Assoc 2006. PMID 16740071 | https://pubmed.ncbi.nlm.nih.gov/16740071/
+date: 2026-12-31
+publish: yes
 ---
 고양이 배가 어느새 분홍빛 맨살이 됐다.
 틈만 나면 배와 뒷다리 안쪽을 핥고 있다.

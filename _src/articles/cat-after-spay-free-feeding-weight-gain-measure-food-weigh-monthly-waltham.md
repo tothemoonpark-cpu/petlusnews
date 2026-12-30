@@ -11,6 +11,8 @@ faq: 중성화 수술을 하면 고양이가 살이 찌나요? | 마음껏 먹�
  건사료 대신 캔 사료를 주면 덜 찌나요? | 이 자료에서는 건사료를 먹은 고양이와 캔 사료를 먹은 고양이 사이에 체중 증가의 차이가 없었다.
  양만 줄이면 체중이 유지되나요? | 양을 조절한 고양이들은 대부분 수술 전 체중 가까이 유지됐다. 다만 양을 꽤 줄였는데도 크게 찐 고양이가 있었다. 얼마나 줄일지는 체중을 재 가며 수의사와 정한다.
 sources: Effects of feeding regimens on bodyweight, composition and condition score in cats following ovariohysterectomy. J Small Anim Pract 2001. PMID 11570385 | https://pubmed.ncbi.nlm.nih.gov/11570385/
+date: 2026-12-31
+publish: yes
 ---
 중성화 수술을 하고 반년이 지났다.
 밥그릇은 예전처럼 늘 채워 두는데, 안아 올리니 전보다 묵직하다.

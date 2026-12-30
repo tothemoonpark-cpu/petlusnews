@@ -11,6 +11,8 @@ faq: 고양이는 간단한 처치에도 마취를 하나요? | 코넬대 고양
  마취 중에는 무엇을 확인하나요? | 맥박, 심장 박동, 점막 색, 반사, 턱의 긴장도를 살펴 마취 깊이를 확인한다. 피 속 산소를 재는 기계와 혈압계도 널리 쓴다.
  수술 뒤 아파 보이면 집에 있는 진통제를 줘도 되나요? | 주면 안 된다. 사람이 먹는 일반 진통제나 해열제는 고양이에게 독이 될 수 있어, 수의사 승인 없이 주지 말라고 안내돼 있다. 아파 보이면 병원에 전화한다.
 sources: Cornell Feline Health Center, Anesthesia | https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/anesthesia
+date: 2026-12-31
+publish: yes
 ---
 새해 첫 주에 고양이 스케일링을 예약해 둔 집이 있다.
 날짜가 다가오자 마취가 마음에 걸린다.

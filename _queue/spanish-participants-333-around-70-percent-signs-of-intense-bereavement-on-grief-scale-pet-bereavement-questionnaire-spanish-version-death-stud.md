@@ -1,8 +1,8 @@
 ---
 publish_date: 2027-01-30
-reviewed: no
-review_note: [12/31] PMID 38950563 초록 직접 대조.
-title: 스페인 참가자 333명 가운데 약 70%가 반려동물 사별 질문지의 슬픔 척도에서 강한 사별 반응의 신호를 보고했다, 스페인어판 질문지를 검증한 자료에서
+reviewed: yes
+review_note: [12/31] PMID 38950563 초록 직접 대조. 퍼플렉시티 대조 https://www.perplexity.ai/session/01ad87fc-b833-4fa9-95ee-38f119482631 지적 반영(제목에 「성인인」 추가). 숫자·내용 일치.
+title: 성인인 스페인 참가자 333명 가운데 약 70%가 반려동물 사별 질문지의 슬픔 척도에서 강한 사별 반응의 신호를 보고했다, 스페인어판 질문지를 검증한 자료에서
 section: 펫로스
 summary: 스페인 세비야대 등의 저자들이 반려동물 사별 질문지(Pet Bereavement Questionnaire) 스페인어판의 타당도와 신뢰도를 살폈다. 성인인 스페인 참가자 333명(평균 31.5세, 여성 76.3%)이 참여했다. 슬픔, 죄책감, 분노라는 원래의 세 요인 구조를 지키되 16문항 가운데 2문항의 자리를 바꾼 모형이 가장 잘 맞았다. 참가자의 약 70%가 슬픔 척도에서 강한 사별 반응의 신호를 보고했고, 여성의 평균이 더 높았다.
 slug: spanish-participants-333-around-70-percent-signs-of-intense-bereavement-on-grief-scale-pet-bereavement-questionnaire-spanish-version-death-stud

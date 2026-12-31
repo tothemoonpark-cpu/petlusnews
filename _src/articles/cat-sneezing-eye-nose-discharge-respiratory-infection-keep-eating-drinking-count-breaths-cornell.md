@@ -11,6 +11,8 @@ faq: 고양이 호흡기 감염은 어떤 증상이 있나요? | 코넬대 고�
  언제 서둘러 병원에 가야 하나요? | 숨쉬기 힘들어하거나 숨이 빠를 때다. 쉬고 있을 때 숨은 일 분에 35번을 넘으면 안 된다고 안내돼 있다. 밥과 물을 먹지 않을 때도 병원에 연락한다.
  예방접종을 했는데도 걸릴 수 있나요? | 그럴 수 있다. 허피스바이러스와 칼리시바이러스 백신은 모든 감염을 막지는 못하지만 병이 심해질 가능성을 줄인다. 두 백신 모두 접종이 권장된다.
 sources: Cornell Feline Health Center, Respiratory Infections (2018년 6월 갱신) | https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/respiratory-infections
+date: 2027-01-01
+publish: yes
 ---
 며칠 전부터 고양이가 연달아 재채기를 한다.
 한쪽 눈에 눈물이 고이고 코끝이 젖어 있다.

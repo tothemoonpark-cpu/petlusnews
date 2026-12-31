@@ -11,6 +11,8 @@ faq: 좋은 동물병원은 무엇을 보고 고르나요? | 머크 수의학 �
  응급 병원을 주치 병원으로 삼아도 되나요? | 응급 병원은 평소 다니는 병원이 문을 닫았을 때 응급 진료를 하는 곳이다. 보통 정기 진료는 하지 않으므로 주치 병원으로 여기지 말라고 안내돼 있다.
  전문 진료가 필요하면 어떻게 하나요? | 복잡한 병이 생기면 평소 다니는 병원의 수의사가 필요에 따라 전문 수의사에게 의뢰할 수 있다. 외과나 피부과처럼 전문 분야 수의사는 주치 수의사와 함께 일한다.
 sources: Merck Veterinary Manual(보호자용), Finding the Right Veterinarian (2025년 9월 갱신) | https://www.merckvetmanual.com/special-pet-topics/health-and-the-human-animal-bond/finding-the-right-veterinarian
+date: 2027-01-01
+publish: yes
 ---
 아플 때마다 그날 문 연 병원을 찾아다닌 집이 있다.
 갈 때마다 처음부터 다시 설명하고, 지난 검사 결과는 어디에 있는지 모른다.

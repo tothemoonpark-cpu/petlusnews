@@ -11,6 +11,8 @@ faq: 사후 절차를 미리 묻는 것이 이상한 일인가요? | 이상한 �
  보호자들은 무엇을 걱정했나요? | 아이의 몸에 이름표가 잘못 붙는 일, 잠시 또는 오래 보관할 때 쓰는 용기의 종류 같은 것을 크게 걱정했다.
  이런 이야기는 얼마나 오래 해야 하나요? | 정해진 것은 없다. 설문에서는 사후 절차에 관한 대화에 20분 이하가 필요하다는 답이 많았다. 내가 필요한 만큼 묻는다.
 sources: Pet Owners' Expectations for Pet End-of-Life Support and After-Death Body Care: Exploration and Practical Applications. Top Companion Anim Med 2021. PMID 33383233 | https://pubmed.ncbi.nlm.nih.gov/33383233/
+date: 2027-01-01
+publish: yes
 ---
 수의사가 "마음의 준비를 하셔야 한다"고 말한 날이다.
 아이를 보낸 뒤에 무엇을 어떻게 해야 하는지 아는 것이 없다.

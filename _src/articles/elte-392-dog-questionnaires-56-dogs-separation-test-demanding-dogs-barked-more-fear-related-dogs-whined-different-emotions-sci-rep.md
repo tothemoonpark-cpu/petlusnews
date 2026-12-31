@@ -11,6 +11,8 @@ faq: 혼자 있을 때 짖으면 모두 분리불안인가요? | 그렇게 말�
  낑낑거리는 것과 짖는 것은 다른가요? | 이 자료에서는 달랐다. 두려움과 관련된 점수는 낑낑거림과 관련됐고, 요구가 많다는 점수는 짖음과 관련됐다.
  소리만 듣고 까닭을 알 수 있나요? | 한 마리의 까닭을 소리로 정할 수는 없다. 영상과 평소 행동을 함께 수의사나 행동 전문가에게 보인다.
 sources: Lenkei R, Faragó T, Bakos V, Pongrácz P. Separation-related behavior of dogs shows association with their reactions to everyday situations that may elicit frustration or fear. Sci Rep 2021;11:19207. PMID 34584126 | https://pubmed.ncbi.nlm.nih.gov/34584126/
+date: 2027-01-01
+publish: yes
 ---
 현관문을 닫고 계단을 내려가는데 짖는 소리가 따라온다.
 옆집 개는 같은 시간에 가느다란 소리로 낑낑거린다.

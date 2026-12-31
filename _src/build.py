@@ -296,6 +296,7 @@ def COOPBOX(a):
     sp=(a.get('coop_box') or '').split()
     if len(sp)!=3 or sp[0]!='kipfri': return ''
     return KIPFRI_BOX if sp[1]<=_today_kst()<=sp[2] else ''
+SCENE='<p class="fix">기사 첫머리의 짧은 장면은 이해를 돕기 위해 편집부가 구성한 것으로 실제 사례가 아닙니다. 「지금 해 볼 일」과 「오늘 저녁에는」은 편집부가 고른 일반적인 방법입니다.</p>'   # 2026-12-31 장면이 실제 사례처럼 읽힌다는 대조 지적
 CARE='<p class="care">마음이 많이 힘드실 때는 혼자 견디지 않으셔도 됩니다. 사랑의전화복지재단 상담센터 1566-2525(펫로스 상담), 자살예방상담전화 109, 정신건강위기상담 1577-0199(야간·공휴일에는 광역정신건강복지센터로 연결)에 전화하실 수 있습니다.</p>'
 for a in arts:
     slug=a['slug']; url=f'https://petlusnews.com/news/{slug}.html'
@@ -314,6 +315,7 @@ for a in arts:
 {('<h3>자주 묻는 질문</h3>'+''.join('<p><strong>'+html.escape(q)+'</strong><br>'+html.escape(an)+'</p>' for q,an in faqs)) if faqs else ''}
 {CARE if a['section']=='펫로스' else ''}
 {('<h3>참고 자료</h3><ul class="src">'+src+'</ul>') if src else ''}
+{SCENE if '## 지금 해 볼 일' in a['body'] else ''}
 <p class="fix">기사에 잘못된 내용이 있으면 tothemoon_park@naver.com 으로 알려 주세요. 확인 즉시 고치고 고친 사실을 밝힙니다.</p>{COOPBOX(a)}</article>'''
     foot=FOOT.replace('href="publisher.html"','href="../publisher.html"').replace('href="about.html"','href="../about.html"').replace('href="publisher.html"','href="../publisher.html"').replace('href="youth.html"','href="../youth.html"').replace('href="privacy.html"','href="../privacy.html"')
     open(f'news/{slug}.html','w',encoding='utf-8').write(page+body+foot)

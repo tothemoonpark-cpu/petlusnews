@@ -11,6 +11,8 @@ faq: 누구를 면담했나요? | 반려동물을 잃은 경험이 있는 이란
  어떤 주제가 나왔나요? | 일곱 가지다. 돌봄의 폭, 죽음의 현존, 깊은 정서적 상처, 함께한 기억에 대한 그리움, 사회적 지지, 정상화, 상징적 대체다.
  저자들은 무엇을 강조했나요? | 반려동물을 애도하는 일이 젊은 사람들에게 죽음이라는 개념을 처음 마주하게 하고, 적응하고 회복하는 과정에서 복잡한 어려움을 준다고 적었다.
 sources: Moradi S, Baharluoei M, Ruhani A, Amini Lari B, Samadian Sarbisheh S, Karami M. A Qualitative Study of Iranian Youth's Experience of Grieving and Coping With the Loss of a Companion Animal. Omega (Westport) 2025. PMID 41466417 | https://pubmed.ncbi.nlm.nih.gov/41466417/
+date: 2027-01-02
+publish: yes
 ---
 스물네 살 보호자에게 고양이의 죽음은 처음 겪는 죽음이다.
 할머니도 할아버지도 아직 살아 계신다.

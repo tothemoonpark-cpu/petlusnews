@@ -11,6 +11,8 @@ faq: 기관 허탈은 어떤 개에게 잘 생기나요? | 머크 수의학 매�
  어떤 증상이 있나요? | 거위 울음처럼 울리는 마른기침이 오래 이어지고, 숨쉬기 힘들어한다. 숨을 들이쉴 때나 내쉴 때 힘들어할 수 있다.
  집에서 무엇을 챙기나요? | 과체중이거나 비만한 개는 체중을 줄이는 일이 매우 중요하다고 안내돼 있다. 운동을 조절하고 흥분과 스트레스를 줄이는 것도 관리에 들어간다. 약이 필요한지는 수의사가 정한다.
 sources: Merck Veterinary Manual(보호자용), Tracheal Collapse in Dogs (2024년 9월 갱신) | https://www.merckvetmanual.com/dog-owners/lung-and-airway-disorders-of-dogs/tracheal-collapse-in-dogs
+date: 2027-01-02
+publish: yes
 ---
 손님이 와서 신이 난 작은 개가 갑자기 "꽥꽥" 하고 기침한다.
 물을 급히 마시다가도, 줄을 당기다가도 같은 소리가 난다.

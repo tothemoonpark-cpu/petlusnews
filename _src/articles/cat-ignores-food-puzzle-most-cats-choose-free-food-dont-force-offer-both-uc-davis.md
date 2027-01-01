@@ -11,6 +11,8 @@ faq: 고양이가 퍼즐 급식기를 쓰지 않는 것은 이상한가요? | �
  활발한 고양이는 퍼즐을 더 좋아하나요? | 이 자료에서는 활동량과 퍼즐 쪽을 고르는 성향 사이에 관계가 없었다. 성별, 나이, 전에 퍼즐 급식기를 써 본 경험도 영향을 주지 않았다.
  그러면 퍼즐 급식기는 쓸모가 없나요? | 그런 뜻은 아니다. 이 자료는 둘을 함께 놓았을 때 무엇을 고르는지를 본 것이다. 퍼즐에서 대부분을 먹은 고양이도 있었다. 고양이가 쓰는지 지켜보며 정한다.
 sources: Domestic cats (Felis catus) prefer freely available food over food that requires effort. Anim Cogn 2022. PMID 34309759 | https://pubmed.ncbi.nlm.nih.gov/34309759/
+date: 2027-01-02
+publish: yes
 ---
 고양이 건강에 좋다기에 퍼즐 급식기를 샀다.
 사료를 넣어 주었더니 한 번 건드려 보고는 빈 밥그릇 앞에 가 앉는다.

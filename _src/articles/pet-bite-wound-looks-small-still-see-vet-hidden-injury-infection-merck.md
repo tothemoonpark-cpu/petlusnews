@@ -11,6 +11,8 @@ faq: 물린 자국이 작으면 집에서 소독만 해도 되나요? | 병원�
  고양이에게 물린 상처는 왜 조심해야 하나요? | 고양이에게 물린 상처는 작게 뚫린 자국인 경우가 많고 쉽게 감염되기 때문이다.
  피가 날 때 먼저 할 일은 무엇인가요? | 상처 관리의 첫 단계는 눌러서 피를 멎게 하고 기본적인 붕대를 대는 것이라고 안내돼 있다. 그런 다음 병원에 간다.
 sources: Merck Veterinary Manual(보호자용), Wound Management (2025년 12월 갱신) | https://www.merckvetmanual.com/special-pet-topics/emergencies/wound-management
+date: 2027-01-02
+publish: yes
 ---
 산책길에서 다른 개와 엉켰다가 떨어졌다.
 털을 헤쳐 보니 옆구리에 작은 구멍 두 개가 보인다.
